@@ -1,0 +1,52 @@
+.tangshan-node-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  padding-block: 1rem;
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  border-block-start: 1px solid var(--design-line, currentColor);
+}
+
+.tangshan-node-index a {
+  color: inherit;
+  padding-block: .35rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.tangshan-node {
+  scroll-margin-top: 2rem;
+  padding-block: clamp(1.75rem, 4vw, 3.5rem);
+  border-block-start: 1px solid var(--design-line, currentColor);
+}
+
+.tangshan-node:last-child {
+  padding-bottom: 0;
+}
+
+.tangshan-node .design-section-head {
+  align-items: start;
+}
+
+.tangshan-node h3 {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.8vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.tangshan-supplement {
+  margin-top: 1.5rem;
+  padding-top: .75rem;
+  border-block-start: 1px solid var(--design-line, currentColor);
+}
+
+.tangshan-supplement summary {
+  width: fit-content;
+  padding-block: .35rem;
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.tangshan-supplement[open] > .design-gallery {
+  margin-top: .75rem;
+}
