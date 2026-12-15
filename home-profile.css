@@ -75,12 +75,115 @@
 .portfolio-home .hero-art {
   order: 0;
   width: 100%;
-  min-height: clamp(340px, 54vh, 520px);
+  grid-template-columns: minmax(0, 1fr);
   align-content: center;
-  padding: 52px 20px 22px;
-  border: 1px solid #dcd1ed;
-  border-radius: 40px 8px 40px 8px;
-  background: #efe6f5;
+  padding: 0;
+}
+
+.portfolio-home .hero-art .television {
+  --roll: 0deg;
+  width: 100%;
+}
+
+.portfolio-home .television::before {
+  content: "";
+  position: absolute;
+  inset: 87% 5% -2%;
+  background: radial-gradient(ellipse, #5127064d, transparent 70%);
+  pointer-events: none;
+}
+
+.tv-shell {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  filter: drop-shadow(0 5px 4px #45260224);
+}
+
+/* Coordinates follow the glass and brass dials of the 1536 × 1024 cabinet. */
+.portfolio-home .tv-screen {
+  position: absolute;
+  left: 14.3%;
+  top: 11.65%;
+  width: 55.85%;
+  height: 60.55%;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  clip-path: url(#crt-window);
+}
+
+.portfolio-home .tv-screen img {
+  width: 100%;
+}
+
+/* Only the layered paper inside the wooden picture frame is visible. */
+#tv-view[src$="cactus-layered-paper-cover.webp"] {
+  object-fit: fill;
+  transform: translateY(2.6%) scale(1.27, 1.245);
+}
+
+.portfolio-home .glass {
+  background: radial-gradient(ellipse 20% 12% at 13% 8%, #fff9, transparent 68%),
+    radial-gradient(ellipse at center, transparent 55%, #2c170b30 83%, #241007aa);
+  box-shadow: inset 0 0 15px 3px #1c0e059e;
+}
+
+.portfolio-home [data-power="off"] .tv-screen > span { opacity: 0; }
+.portfolio-home .tv-screen:focus-visible { box-shadow: inset 0 0 0 6px #fff3ac; }
+.portfolio-home .tv-screen:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: 6%;
+  border: 2px solid white;
+  border-radius: 15%;
+}
+
+.tv-dial {
+  position: absolute;
+  left: 81.5%;
+  transform: translate(-50%, -50%);
+  width: max(10.7%, 36px);
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition: box-shadow .18s;
+}
+
+.tv-dial.power { top: 19.5%; }
+.tv-dial.tune { top: 36.9%; }
+.tv-dial:disabled { cursor: default; }
+.tv-dial:enabled:hover, .tv-dial:focus-visible {
+  box-shadow: inset 0 0 0 2px #fff7cd, 0 0 12px #ffcf79aa;
+}
+
+.portfolio-home .tv-caption {
+  margin-top: 22px;
+  align-items: center;
+  gap: 8px 15px;
+  min-height: 32px;
+}
+
+#tv-link { text-underline-offset: 4px; }
+#tv-next {
+  background: transparent;
+  color: inherit;
+  border: 1px solid #b8a78d;
+  border-radius: 20px;
+  font: inherit;
+  padding: 5px 13px;
+  cursor: pointer;
+}
+#tv-next:hover { background: #eadfcf; }
+
+@media (max-width: 480px) {
+  .portfolio-home .tv-caption { gap: 6px 10px; }
+  .tv-dial { width: 11.5%; }
 }
 
 @media (max-width: 800px) {
@@ -94,5 +197,5 @@
 
   .portfolio-home .home-profile h1 { font-size: clamp(56px, 12vw, 84px); }
   .home-roles { margin-block: 18px 22px; }
-  .portfolio-home .hero-art { min-height: 305px; }
+  .portfolio-home .hero-art { min-height: 0; }
 }

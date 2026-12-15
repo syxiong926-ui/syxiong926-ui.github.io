@@ -11,13 +11,15 @@ const tune = tv.querySelector('.tune');
 const view = document.querySelector('#tv-view');
 const status = document.querySelector('#tv-status');
 const link = document.querySelector('#tv-link');
+const next = document.querySelector('#tv-next');
 const channels = [
+  ['cactus-layered-paper-cover.webp','仙人掌多层纸雕','projects/desert-box.html'],
   ['tv-living-front.webp','ATO 复古电视圣诞摆件','projects/ato-tv.html'],
   ['tv-living-open.webp','打开后的微缩圣诞屋','projects/ato-tv.html'],
   ['craft-spot-stage.webp','纸雕便签舞台','projects/paper-stage.html'],
   ['craft-spot-light.webp','纸雕灯系列','projects/paper-lamp.html'],
 ];
-let on = false;
+let on = tv.dataset.power === 'on';
 let channel = 0;
 function renderTv(){
   const [image,title,url] = channels[channel];
@@ -26,17 +28,20 @@ function renderTv(){
   screen.setAttribute('aria-label',on ? '关闭复古电视' : '打开复古电视');
   power.setAttribute('aria-pressed',String(on));
   tune.disabled = !on;
+  next.hidden = !on;
+  link.hidden = !on;
   view.src = 'assets/'+image;
   view.alt = title;
   link.href = url;
-  link.textContent = '查看 '+title;
-  status.textContent = on ? '频道 '+String(channel+1).padStart(2,'0')+' · '+title : '点击电视开机';
-  tv.querySelector('.osd').textContent='CH '+String(channel+1).padStart(2,'0');
+  link.textContent = title+' ↗';
+  status.textContent = on ? '频道 '+String(channel+1).padStart(2,'0') : '点击电视开机';
 }
 function toggleTv(){on=!on;if(!on)channel=0;renderTv();}
 screen.addEventListener('click',toggleTv);
 power.addEventListener('click',toggleTv);
 tune.addEventListener('click',()=>{channel=(channel+1)%channels.length;renderTv();});
+next.addEventListener('click',()=>tune.click());
+renderTv();
 }
 const tabs = [...document.querySelectorAll('[role=tab]')];
 function selectTab(next,focus=false){

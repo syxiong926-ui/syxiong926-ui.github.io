@@ -17,24 +17,20 @@
         </address>
       </div>
       <div class="hero-art">
-        <div class="orbit one" aria-hidden="true"></div><div class="orbit two" aria-hidden="true"></div>
-        <span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✧</span><span class="spark s3" aria-hidden="true">+</span>
-        <div class="television" data-power="off">
-          <div class="tv-antenna" aria-hidden="true"><i></i><i></i></div>
-          <div class="tv-cabinet">
-            <button type="button" class="tv-screen" aria-label="打开复古电视" aria-pressed="false">
-              <span class="tv-image-wrap"><img id="tv-view" src="assets/tv-living-front.webp" alt="ATO 复古电视圣诞摆件" fetchpriority="high" width="1200" height="900"></span>
-              <span class="glass" aria-hidden="true"></span>
-              <span class="osd" aria-hidden="true">CH 01</span>
-              <span class="play-icon" aria-hidden="true">▶</span>
-            </button>
-            <div class="tv-console">
-              <span class="speaker" aria-hidden="true"></span>
-              <div class="tv-buttons"><button type="button" class="power" aria-pressed="false" aria-label="电源">⏻</button><button type="button" class="tune" disabled>换台</button></div>
-            </div>
-          </div>
-          <i class="foot first" aria-hidden="true"></i><i class="foot last" aria-hidden="true"></i>
+        <div class="television" data-power="on">
+          <img class="tv-shell" src="assets/tv-walnut-b1.png" alt="" width="1536" height="1024" fetchpriority="high" draggable="false">
+          <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+            <clipPath id="crt-window" clipPathUnits="objectBoundingBox">
+              <path d="M.5 0 Q.85 0 .916 .048 C.985 .091 1 .166 1 .5 S.988 .93 .91 .966 Q.82 1 .5 1 T.09 .966 C.012 .93 0 .834 0 .5 S.015 .091 .084 .048 Q.15 0 .5 0Z"/>
+            </clipPath>
+          </defs></svg>
+          <button type="button" class="tv-screen" aria-label="关闭复古电视" aria-pressed="true">
+            <span class="tv-image-wrap"><img id="tv-view" src="assets/cactus-layered-paper-cover.webp" alt="仙人掌多层纸雕" fetchpriority="high" width="1254" height="1254"></span>
+            <span class="glass" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="tv-dial power" aria-pressed="true" aria-label="电源" title="开关电视"></button>
+          <button type="button" class="tv-dial tune" aria-label="换台" title="换台"></button>
         </div>
-        <div class="tv-caption"><span id="tv-status" role="status">点击电视开机</span><a id="tv-link" href="projects/ato-tv.html">查看 ATO 复古电视</a></div>
+        <div class="tv-caption"><span id="tv-status" role="status">频道 01</span><a id="tv-link" href="projects/desert-box.html">仙人掌多层纸雕 ↗</a><button type="button" id="tv-next">换台</button></div>
       </div>
     </section></main><dialog id="command-panel" class="command-panel" aria-labelledby="command-title"><div class="command-head"><h2 id="command-title">快捷导航</h2><button class="close-command" type="button">关闭 <kbd>Esc</kbd></button></div><form><label for="quick-command">输入命令或选择快捷项</label><div class="command-entry"><input id="quick-command" type="text" autocomplete="off" spellcheck="false" placeholder="例如 craft"><button type="submit">执行</button></div></form><div class="command-options"><button type="button" data-command="home">首页</button><button type="button" data-command="career">工作经历</button><button type="button" data-command="space">环境设计作品</button><button type="button" data-command="craft">手工作品</button><button type="button" data-command="social">个人账号运营</button><button type="button" data-command="bw">灰度</button><button type="button" data-command="negative">反色</button><button type="button" data-command="reset">恢复原色</button></div><p class="command-status" role="status"></p></dialog></body></html>
