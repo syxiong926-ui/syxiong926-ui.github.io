@@ -1,76 +1,142 @@
 .portfolio-home .hero {
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-  gap: clamp(28px, 5vw, 84px);
+  gap: clamp(24px, 4vw, 68px);
   width: min(1180px, calc(100% - 72px));
   min-height: calc(100svh - 88px);
-  padding-block: clamp(36px, 7vh, 90px);
+  padding-block: clamp(26px, 5vh, 64px);
 }
 
-.portfolio-home .home-profile {
-  padding-block: 12px;
+.home-profile {
+  --olive: #4e6343;
   min-width: 0;
+  container-type: inline-size;
+}
+
+.home-profile p { margin: 0; }
+
+.home-channel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--olive);
+  font: 600 13px/1.4 "Courier New", monospace;
+  letter-spacing: .1em;
+}
+
+.home-channel::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: var(--olive);
+  border-radius: 50%;
 }
 
 .portfolio-home .home-profile h1 {
-  margin: 0;
+  margin: 16px 0 0;
   text-align: left;
-  font-size: clamp(64px, 8vw, 114px);
-  line-height: 1.04;
-  letter-spacing: -.075em;
+  font-size: clamp(38px, 14cqi, 78px);
+  line-height: 1.14;
+  letter-spacing: -.055em;
+  white-space: nowrap;
+}
+
+.home-profile h1 span {
+  display: inline;
+  padding: 0;
+  background: none;
+  transform: none;
+  font-size: .64em;
+  font-weight: 650;
+  letter-spacing: -.045em;
+  margin: 0 .12em 0 0;
+}
+
+.home-signature {
+  color: var(--olive);
+  font: italic 23px/1.4 Georgia, "Times New Roman", serif;
+  letter-spacing: .03em;
+}
+
+.home-profile .home-motto {
+  margin: 24px 0 10px;
+  color: #78452a;
+  font: 600 clamp(18px, 6.2cqi, 31px)/1.4 "Kaiti SC", KaiTi, STKaiti, "Noto Serif CJK SC", serif;
 }
 
 .home-roles {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-  padding: 0;
-  margin: 24px 0 30px;
-  list-style: none;
-}
-
-.home-roles li {
-  padding: 7px 12px;
-  border: 1px solid #d6cebf;
-  border-radius: 5px;
-  font-size: clamp(14px, 1.35vw, 17px);
+  font-size: clamp(14px, 4.4cqi, 17px);
   font-weight: 650;
+  letter-spacing: .04em;
+  color: var(--olive);
 }
+.home-roles span { margin-inline: .25em; font-weight: 400; }
 
-.home-roles li:first-child {
-  background: #e4edae;
-  border-color: #b8c477;
+.home-story {
+  margin-block: 18px 24px;
+  max-width: 32em;
+  font-size: clamp(15px, 3.55cqi, 16px);
+  line-height: 1.85;
+  color: #4d4840;
+  text-wrap: pretty;
 }
+.home-story p + p { margin-top: 4px; }
 
-.home-contact {
-  display: grid;
-  gap: 10px;
-  padding-block: 18px 0;
-  border-top: 1px solid #d6cebf;
-  font-style: normal;
-}
-
-.home-contact div {
-  display: grid;
-  grid-template-columns: 3em minmax(0, 1fr);
-  align-items: baseline;
+.home-projects, .home-contact {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 12px;
 }
 
-.home-contact span {
-  color: #5f574b;
-  font-size: 14px;
+.home-projects a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 3cqi, 18px);
+  padding: 11px clamp(10px, 4cqi, 22px);
+  border: 1px solid var(--olive);
+  border-radius: 6px;
+  font-size: clamp(14px, 4cqi, 16px);
+  font-weight: 650;
+  text-decoration: none;
+  color: var(--olive);
+  transition: color .2s, background-color .2s;
+}
+
+.home-projects a:first-child { background: var(--olive); color: #fffdf6; }
+.home-projects a:hover { background: #35472d; color: white; }
+.home-projects a span { font-size: 1.12em; line-height: 1; }
+
+.home-contact {
+  margin-top: 22px;
+  gap: 10px 24px;
+  font-style: normal;
+  font-size: 15px;
 }
 
 .home-contact a {
-  width: fit-content;
-  max-width: 100%;
-  font-size: clamp(16px, 1.65vw, 21px);
-  font-weight: 650;
-  text-decoration-color: #bdb2a1;
-  text-underline-offset: .22em;
-  overflow-wrap: anywhere;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
 }
+.home-contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.home-contact svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: var(--olive);
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+.tv-hint {
+  color: #6e604d;
+  font-size: 13px;
+  letter-spacing: .06em;
+  margin: 7px 0 0;
+}
+.television[data-power="off"] ~ .tv-hint { visibility: hidden; }
 
 .portfolio-home .hero-art {
   order: 0;
@@ -195,7 +261,8 @@
     padding-block: 24px 42px;
   }
 
-  .portfolio-home .home-profile h1 { font-size: clamp(56px, 12vw, 84px); }
-  .home-roles { margin-block: 18px 22px; }
+  .home-profile .home-motto { margin-top: 16px; }
+  .home-projects a { flex: 1; }
+  .home-contact { font-size: 14px; gap: 8px 16px; }
   .portfolio-home .hero-art { min-height: 0; }
 }
