@@ -7,7 +7,7 @@ const out = d.querySelector('.command-status');
 const opener = document.querySelector('.hotkey');
 const routes = {
   home:'index.html', career:'experience.html', space:'environment.html', craft:'handmade.html', social:'social.html',
-  首页:'index.html', 工作经历:'experience.html', 环境设计作品:'environment.html', 手工作品:'handmade.html', 个人账号运营:'social.html'
+  首页:'index.html', 工作经历:'experience.html', 环境设计作品:'environment.html', 手工作品:'handmade.html', 内容运营:'social.html'
 };
 const tones = {bw:'mono',negative:'invert',reset:'',灰度:'mono',反色:'invert',重置:''};
 function command(value) {
