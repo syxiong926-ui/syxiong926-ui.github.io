@@ -86,34 +86,10 @@
 }
 .home-story p + p { margin-top: 4px; }
 
-.home-projects, .home-contact {
+.home-contact {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
-}
-
-.home-projects a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: clamp(6px, 3cqi, 18px);
-  padding: 11px clamp(10px, 4cqi, 22px);
-  border: 1px solid var(--olive);
-  border-radius: 6px;
-  font-size: clamp(14px, 4cqi, 16px);
-  font-weight: 650;
-  text-decoration: none;
-  color: var(--olive);
-  transition: color .2s, background-color .2s;
-}
-
-.home-projects a:first-child { background: var(--olive); color: #fffdf6; }
-.home-projects a:hover { background: #35472d; color: white; }
-.home-projects a span { font-size: 1.12em; line-height: 1; }
-
-.home-contact {
-  margin-top: 22px;
   gap: 10px 24px;
   font-style: normal;
   font-size: 15px;
@@ -275,7 +251,6 @@
   }
 
   .home-profile .home-motto { margin-top: 16px; }
-  .home-projects a { flex: 1; }
   .home-contact { font-size: 14px; gap: 8px 16px; }
   .portfolio-home .hero-art { min-height: 0; }
 }
