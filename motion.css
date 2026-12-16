@@ -1,4 +1,4 @@
-@view-transition{navigation:auto}
+@view-transition{navigation:none}
 ::view-transition-old(root){animation:.22s ease-in both page-out}
 ::view-transition-new(root){animation:.46s cubic-bezier(.2,.8,.22,1) both page-in}
 @keyframes page-out{to{opacity:0;transform:translateY(-12px)}}
@@ -123,4 +123,14 @@ html[data-catalog-tone=invert] body{filter:invert(1) hue-rotate(180deg)}
 @keyframes section-title{from{opacity:.3;transform:translateY(12px);clip-path:inset(20% 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
 @media(prefers-reduced-motion:reduce){
   ::view-transition-old(portfolio-nav),::view-transition-new(portfolio-nav),::view-transition-old(portfolio-body),::view-transition-new(portfolio-body){animation:none!important}
+}
+
+.portfolio-home .intro-curtain { background: #151318; color: #f8f2fc; }
+.portfolio-home .intro-curtain span {
+  border: 1px solid #c3a9cc99;
+  background: #332937;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 999px;
 }

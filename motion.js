@@ -14,7 +14,7 @@ function command(value) {
   const key = value.trim().toLowerCase();
   if(Object.hasOwn(routes,key)){
     d.close();
-    (window.portfolioNavigate ?? (url=>window.location.assign(url)))(routes[key]);
+    window.location.assign(routes[key]);
     return;
   }
   if(Object.hasOwn(tones,key)){
@@ -45,8 +45,15 @@ window.addEventListener('keydown',event=>{
   event.preventDefault();
   showCommands();
 });
-if(page.classList.contains('portfolio-home') && !document.documentElement.dataset.routeTurn && !reduce.matches && !location.hash && !sessionStorage.getItem('studio-intro-playing')){
-  sessionStorage.setItem('studio-intro-playing','1');
+function shouldPlayIntro(){
+  try {
+    if(sessionStorage.getItem('studio-intro-playing'))return false;
+    sessionStorage.setItem('studio-intro-playing','1');
+    return true;
+  } catch { return false; }
+}
+if(page.classList.contains('portfolio-home') && matchMedia('(hover: hover) and (pointer: fine)').matches && !reduce.matches && !location.hash && shouldPlayIntro()){
+
   const curtain=document.createElement('div');
   curtain.className='intro-curtain';
   curtain.setAttribute('aria-hidden','true');
@@ -85,16 +92,61 @@ if(tv && art && !reduce.matches && matchMedia('(pointer:fine)').matches){
     tv.style.removeProperty('--pitch');
   });
 }
-let tuneTimer;
-for(const manager of tv?.querySelectorAll('button') ?? []){
- manager.addEventListener('click',()=>{
-    if(reduce.matches)return;
-    tv.classList.remove('is-switching');
-    cancelAnimationFrame(tuneTimer);
-    tuneTimer=requestAnimationFrame(()=>tv.classList.add('is-switching'));
- });
-}
-tv?.querySelector('.tv-image-wrap').addEventListener('animationend',()=>tv.classList.remove('is-switching'));
+if(tv){
+  const snow = tv.querySelector('.tv-snow');
+  const ctx = snow.getContext('2d', {alpha:false});
+  const {width, height} = snow;
+  const frame = ctx?.createImageData(width, height);
+  const duration = 460;
+  let animation;
 
+  function stopSnow(){
+    cancelAnimationFrame(animation);
+    snow.hidden = true;
+  }
+
+  function playSnow(){
+    stopSnow();
+    tv.classList.remove('is-switching');
+    if(!ctx || reduce.matches || tv.dataset.power !== 'on') return;
+    const start = performance.now();
+    const offset = Math.random() * height;
+    function draw(now){
+      const t = Math.max(0, (now - start) / duration);
+      if(t >= 1) return stopSnow();
+      // A rolling sync band and a few unstable scan lines over fine analogue grain.
+      const band = (offset + t * height * 1.35) % height;
+      let i = 0;
+      for(let y = 0; y < height; y++){
+        const distance = Math.abs(y - band);
+        const roll = Math.max(0, 1 - Math.min(distance, height - distance) / 21);
+        const streak = Math.random() < .035 ? Math.random() * 95 - 45 : 0;
+        const bias = (y % 2 ? -10 : 5) + streak - 66 * roll + (Math.random() - .5) * 28;
+        for(let x = 0; x < width; x++){
+          const value = 14 + Math.random() * 225 + bias;
+          frame.data[i++] = value;
+          frame.data[i++] = value;
+          frame.data[i++] = value;
+          frame.data[i++] = 255;
+        }
+      }
+      ctx.putImageData(frame, 0, 0);
+      snow.style.opacity = Math.min(1, (1 - t) / .46);
+      animation = requestAnimationFrame(draw);
+    }
+    snow.hidden = false;
+    draw(start);
+  }
+
+  // The caption button forwards its click to this same dial.
+  tv.querySelector('.tune').addEventListener('click', playSnow);
+  tv.querySelector('.power').addEventListener('click',()=>{
+    stopSnow();
+    if(!reduce.matches) tv.classList.add('is-switching');
+  });
+  tv.querySelector('.tv-image-wrap').addEventListener('animationend',()=>tv.classList.remove('is-switching'));
+  reduce.addEventListener('change', stopSnow);
+  window.addEventListener('pagehide', stopSnow);
+}
 
 }

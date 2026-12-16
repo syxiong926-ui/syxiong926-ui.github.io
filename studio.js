@@ -13,19 +13,25 @@ const status = document.querySelector('#tv-status');
 const link = document.querySelector('#tv-link');
 const next = document.querySelector('#tv-next');
 const channels = [
-  ['cactus-layered-paper-cover.webp','仙人掌多层纸雕','projects/desert-box.html'],
-  ['tv-living-front.webp','ATO 复古电视圣诞摆件','projects/ato-tv.html'],
-  ['tv-living-open.webp','打开后的微缩圣诞屋','projects/ato-tv.html'],
-  ['craft-spot-stage.webp','纸雕便签舞台','projects/paper-stage.html'],
-  ['craft-spot-light.webp','纸雕灯系列','projects/paper-lamp.html'],
+  ['tv-channel-experience.webp','工作经历 / 从设计到运营','experience.html'],
+  ['tv-channel-environment.webp','环境设计 / 室内与景观','environment.html'],
+  ['tv-channel-handmade.webp','手作案例 / 纸雕与微缩场景','handmade.html'],
+  ['tv-channel-social.webp','内容运营 / 个人账号与 Atomm','social.html'],
 ];
 let on = tv.dataset.power === 'on';
-let channel = 0;
+const startChannel = channels.findIndex(([, , url]) => url === link.getAttribute('href'));
+let channel = startChannel;
 function renderTv(){
   const [image,title,url] = channels[channel];
   tv.dataset.power = on ? 'on' : 'off';
-  screen.setAttribute('aria-pressed',String(on));
-  screen.setAttribute('aria-label',on ? '关闭复古电视' : '打开复古电视');
+  if(on){
+    screen.setAttribute('href',url);
+    screen.setAttribute('aria-label','进入'+title);
+  }else{
+    screen.removeAttribute('href');
+    screen.removeAttribute('aria-label');
+  }
+  screen.setAttribute('aria-hidden',String(!on));
   power.setAttribute('aria-pressed',String(on));
   tune.disabled = !on;
   next.hidden = !on;
@@ -34,10 +40,9 @@ function renderTv(){
   view.alt = title;
   link.href = url;
   link.textContent = title+' ↗';
-  status.textContent = on ? '频道 '+String(channel+1).padStart(2,'0') : '点击电视开机';
+  status.textContent = on ? '频道 '+String(channel+1).padStart(2,'0') : '点击右上方旋钮开机';
 }
-function toggleTv(){on=!on;if(!on)channel=0;renderTv();}
-screen.addEventListener('click',toggleTv);
+function toggleTv(){on=!on;if(!on)channel=startChannel;renderTv();}
 power.addEventListener('click',toggleTv);
 tune.addEventListener('click',()=>{channel=(channel+1)%channels.length;renderTv();});
 next.addEventListener('click',()=>tune.click());

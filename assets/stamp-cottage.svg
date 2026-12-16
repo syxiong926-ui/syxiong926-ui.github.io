@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 100" preserveAspectRatio="xMidYMid slice">
+<path fill="#dc9362" d="M0 0H180V100H0Z"/>
+<circle cx="65" cy="34" r="20" fill="#ffdf98"/>
+<path fill="#fff3d9" d="M4 29Q9 23 20 24T40 25L54 29ZM98 41Q112 34 120 37T139 38L152 41Z"/>
+<path d="M0 58 28 36 77 66 112 43 144 54 180 35V100H0Z" fill="#fff2d0" opacity=".6"/>
+<path d="M0 74Q46 42 87 65T180 54V100H0Z" fill="#a64c30"/>
+<path d="M0 73 Q38 69 72 79T180 68V100H0Z" fill="#592e26" opacity=".6"/>
+<g fill="#592e26">
+<path d="M0 83Q41 72 80 84T180 78V100H0Z"/>
+<path d="M70 95V69L91 54 111 69V95Z"/>
+<path d="M62 72 90 49 119 72 115 74 90 56 66 75Z"/>
+<path fill="#ffe4a1" d="M81 74H88V81H81ZM94 74H101V81H94Z"/>
+<path transform="translate(33 40) scale(1.16)" d="M0 0 -9 17 -5 16 -13 31 -7 29 -17 45 -2 42 -2 52 2 52 2 42 17 45 7 29 13 31 5 16 9 17Z"/>
+<path transform="translate(51 62) scale(0.68)" d="M0 0 -9 17 -5 16 -13 31 -7 29 -17 45 -2 42 -2 52 2 52 2 42 17 45 7 29 13 31 5 16 9 17Z"/>
+<path transform="translate(150 51) scale(1)" d="M0 0 -9 17 -5 16 -13 31 -7 29 -17 45 -2 42 -2 52 2 52 2 42 17 45 7 29 13 31 5 16 9 17Z"/>
+</g>
+</svg>

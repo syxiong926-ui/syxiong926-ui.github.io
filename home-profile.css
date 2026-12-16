@@ -1,3 +1,7 @@
+.portfolio-home .mast {
+  grid-template-columns: 1fr auto;
+}
+
 .portfolio-home .hero {
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
@@ -185,10 +189,17 @@
   width: 100%;
 }
 
-/* Only the layered paper inside the wooden picture frame is visible. */
-#tv-view[src$="cactus-layered-paper-cover.webp"] {
-  object-fit: fill;
-  transform: translateY(2.6%) scale(1.27, 1.245);
+.portfolio-home .television[data-power="on"] .tv-screen img {
+  filter: none;
+}
+
+.portfolio-home .tv-snow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  image-rendering: pixelated;
 }
 
 .portfolio-home .glass {
@@ -198,6 +209,7 @@
 }
 
 .portfolio-home [data-power="off"] .tv-screen > span { opacity: 0; }
+.portfolio-home [data-power="off"] .tv-screen { cursor: default; }
 .portfolio-home .tv-screen:focus-visible { box-shadow: inset 0 0 0 6px #fff3ac; }
 .portfolio-home .tv-screen:focus-visible::after {
   content: "";
@@ -253,6 +265,7 @@
 }
 
 @media (max-width: 800px) {
+  .portfolio-home .mast { min-height: 60px; }
   .portfolio-home .hero {
     grid-template-columns: 1fr;
     width: min(570px, calc(100% - 34px));

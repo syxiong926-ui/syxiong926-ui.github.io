@@ -194,9 +194,9 @@
   transition: transform .65s cubic-bezier(.2,.74,.23,1);
 }
 
-.spatial-inspecting img { transform: scale(1.42); }
+.spatial-inspecting img { transform: scale(1.03); }
 .spatial-visual:focus-visible .spatial-image:not(.spatial-inspecting) img {
-  transform: scale(1.08);
+  transform: scale(1.03);
   transform-origin: center;
 }
 .spatial-index a:focus-visible, .spatial-cta:focus-visible, .spatial-visual:focus-visible {
