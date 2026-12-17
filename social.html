@@ -1,213 +1,511 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="熊诗昳的内容运营作品集，记录个人手作账号的创作与社群运营，以及 Atomm 的专题搭建、竞赛策划和创作者采访。"><meta name="theme-color" content="#f6f3e9"><link rel="icon" href="data:,"><title>内容运营｜熊诗昳作品集</title><link rel="stylesheet" href="studio.css"><script src="studio.js" defer></script><link rel="stylesheet" href="motion.css?v=139"><script src="motion.js?v=139" defer></script><link rel="stylesheet" href="social.css?v=138"><link rel="stylesheet" href="atomm-ops.css?v=138"><script src="social.js?v=138" defer></script></head><body class="motion-site category-page" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>内容运营｜熊诗昳作品集</title><meta name="theme-color" content="#f7f3eb"><link rel="icon" href="data:,"><style>@font-face{font-family:Arcade;src:local("Arial Black");font-display:swap}
+:root{--paper:#f6f3e9;--ink:#1b2220;--lime:#dfef87;--pink:#f3bade;--lav:#e5deff;--line:#242b2740;--max:1320px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif}img{display:block;width:100%;height:auto}a{color:inherit}button{font:inherit;color:inherit}a:focus-visible,button:focus-visible{outline:3px solid #7855c9;outline-offset:4px}.skip{position:fixed;top:-200px;left:1rem;padding:1rem;background:#fff;z-index:20}.skip:focus{top:1rem}.new-wrap{width:min(var(--max),calc(100% - 100px));margin-inline:auto}section[id]{scroll-margin-top:96px}
+.mast{min-height:83px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:12px clamp(20px,4vw,67px);position:sticky;top:0;z-index:10;background:#f6f3e9f2;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.identity{font-size:19px;display:inline-flex;align-items:center;gap:10px;text-decoration:none;width:max-content}.mark{background:#1b2220;color:var(--lime);width:34px;height:34px;display:grid;place-items:center;border-radius:8px;font-size:22px}.mast nav{display:flex;gap:5px;padding:5px;background:#eae6db;border:1px solid #dedacf;border-radius:11px}.mast nav a{white-space:nowrap;text-decoration:none;padding:9px 15px;font-size:14px;border:1px solid transparent;border-radius:6px;transition:background .2s}.mast nav a:hover,.mast nav a[aria-current]{background:var(--lime);border-color:#252c2180}.mast-profile{justify-self:end;text-decoration:none;padding:8px 2px;border-bottom:1px solid;font:700 15px ui-monospace,monospace}.hero{min-height:min(660px,calc(100svh - 83px));display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(30px,5vw,74px);padding-block:clamp(44px,7vh,86px)}.hero-tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--ink);border-radius:99px;padding:7px 15px;font-size:14px;margin:0 0 24px;letter-spacing:.04em}.hero-tag span{font-size:18px;line-height:1}.hero h1{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;font-size:clamp(55px,7.4vw,119px);line-height:1.11;letter-spacing:-.09em;font-weight:950;margin:0;white-space:nowrap}.hero h1 span{display:table;background:var(--lime);padding:.012em .16em .09em .07em;margin:.08em 0 0 -.07em;transform:rotate(-2deg);border-radius:5px 17px 4px 13px}.hero-description{font-size:clamp(16px,1.5vw,21px);line-height:1.65;margin:28px 0 22px;max-width:24rem}.action{display:inline-flex;align-items:center;gap:14px;padding:11px 17px;background:var(--ink);color:var(--paper);text-decoration:none;border:1px solid var(--ink);border-radius:6px;font-size:14px;font-weight:700}.action:hover{color:var(--ink);background:var(--lime)}.hero-art{background:var(--lav);border:1px solid #211b34;border-radius:44px 8px 42px 8px;min-width:0;min-height:480px;position:relative;display:grid;place-items:center;padding:54px 23px 52px;overflow:hidden;isolation:isolate}.orbit{border:1px solid #2b18574b;position:absolute;left:50%;top:44%;width:96%;height:45%;border-radius:100%;transform:translate(-50%,-50%) rotate(-23deg);z-index:-1}.orbit.two{width:90%;height:53%;transform:translate(-50%,-50%) rotate(25deg)}.spark{position:absolute;font-size:34px;line-height:1;color:#6e489f;pointer-events:none}.s1{top:13%;left:12%}.s2{top:33%;right:7%;font-size:37px}.s3{bottom:17%;left:12%;font:700 28px ui-monospace,monospace}.television{width:min(85%,405px);position:relative;transform:rotate(-5deg);transition:transform .4s ease}.television:hover,.television:focus-within{transform:rotate(-2deg) translateY(-4px)}.tv-cabinet{position:relative;z-index:1;background:linear-gradient(144deg,#ffa892,#ed7c62 85%);border:2px solid #39251e;border-radius:30px 29px 28px 30px;padding:15px 15px 11px;box-shadow:inset 0 2px 0 #ffe1bb,inset 0 -5px 0 #8a3e3855,11px 12px 0 #6f473b,13px 14px 0 #372619,21px 27px 30px #34255044}.tv-antenna{position:absolute;left:52%;top:0;width:60px;height:40px;transform:translate(-50%,-53%)}.tv-antenna i{width:4px;height:53px;position:absolute;left:50%;bottom:8px;background:#35312f;border-radius:4px;transform:rotate(-36deg);transform-origin:bottom}.tv-antenna i+i{transform:rotate(35deg)}.tv-antenna i:after{content:"";display:block;width:12px;height:12px;border:1px solid #312421;background:#e9947d;border-radius:50%;transform:translate(-4px,-4px)}.foot{position:absolute;bottom:-17px;background:#483630;width:36px;height:23px;border-radius:3px 2px 8px 8px;border:1px solid #272423;transform:skew(-8deg)}.foot.first{left:35px}.foot.last{right:34px}.tv-screen{display:block;position:relative;width:100%;aspect-ratio:1.52;background:#202829;border:5px solid #30251f;border-radius:23px;overflow:hidden;cursor:pointer;padding:0;box-shadow:0 0 0 2px #9f4d4055,inset 0 0 14px #100e0cee}.tv-image-wrap{display:block;position:absolute;inset:0}.tv-screen img{height:100%;object-fit:cover;object-position:50% 50%;filter:brightness(.57) saturate(.78);transition:filter .36s}.television[data-power=on] .tv-screen img{filter:brightness(1) saturate(1.08)}.glass{position:absolute;inset:0;pointer-events:none;background:linear-gradient(145deg,#fff3 0%,transparent 48%),repeating-linear-gradient(0deg,transparent 0 3px,#0002 3px 4px);box-shadow:inset 0 0 22px #110d0e7a}.osd{position:absolute;top:10px;left:13px;background:#2227;color:#e6f1b1;padding:4px 6px;font:700 13px ui-monospace,monospace;opacity:0}.television[data-power=on] .osd{opacity:1}.play-icon{position:absolute;top:50%;left:50%;translate:-50% -50%;background:var(--lime);border:1px solid #191f18;color:#252b20;border-radius:999px;width:52px;height:52px;display:grid;place-items:center;padding-left:3px;font-size:18px;box-shadow:0 4px 0 #161b19}.television[data-power=on] .play-icon{display:none}.tv-console,.tv-buttons{display:flex;align-items:center;justify-content:space-between;gap:8px}.tv-console{padding:11px 2px 4px}.speaker{width:74px;height:22px;border-radius:4px;background:repeating-linear-gradient(90deg,#773f32 0 3px,transparent 3px 7px);opacity:.8}.tv-buttons button{border:1px solid #34251d;border-radius:6px;background:#f9e0a7;min-width:47px;min-height:34px;font-size:13px;font-weight:700;box-shadow:0 2px #593932;cursor:pointer}.tv-buttons .power{background:var(--lime);font-size:18px}.tv-buttons button:disabled{opacity:.55;cursor:default}.tv-caption{position:absolute;bottom:16px;left:25px;right:25px;display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:700}.seam{height:11px;border-block:1px solid var(--ink);background:repeating-linear-gradient(135deg,var(--ink) 0 1px,transparent 1px 7px)}
+.section{padding:70px 0 78px;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;padding-bottom:22px;margin-bottom:28px;border-bottom:1px solid var(--ink)}.section-head h2{margin:0;font-size:clamp(35px,5vw,70px);letter-spacing:-.08em;line-height:1.1}.section-head p{margin:0;font-size:16px;max-width:410px;line-height:1.6}.resume{background:#fbfaf4}.resume-grid{display:grid;grid-template-columns:1fr 1.55fr;gap:clamp(25px,8vw,120px)}.resume-grid h3{font-size:21px;margin:0 0 12px}.resume-summary{align-self:start;padding:26px;background:var(--lav);border:1px solid var(--ink);border-radius:12px;line-height:1.65}.resume-summary h3:not(:first-child){margin-top:23px}.resume-summary p,.resume-list p{margin:0 0 12px;line-height:1.65}.skills{list-style:none;display:flex;flex-wrap:wrap;gap:5px;padding:0;margin:0}.skills li{border:1px solid #31274466;border-radius:20px;padding:4px 9px;font-size:14px}.resume-list article{border-top:1px solid var(--line);padding:15px 0 4px}.resume-list article h4{margin:0 0 6px;font-size:19px}.job-meta{font-size:14px;color:#4a544c}.button{border:1px solid var(--ink);border-radius:6px;background:#fff;padding:9px 13px;cursor:pointer;font-size:14px;white-space:nowrap}.button:hover{background:var(--lime)}.spatial{background:#e9eddb}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}.card{border:1px solid var(--ink);background:#fffdf7;border-radius:12px 12px 7px 7px;overflow:hidden;min-width:0;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:4px 5px 0 #252c21}.card>a{height:100%;display:block;text-decoration:none}.card-visual{aspect-ratio:1.65;overflow:hidden;background:#e8e5dc}.card-visual img{height:100%;object-fit:cover;transition:transform .35s}.card:hover img{transform:scale(1.035)}.card-copy{padding:19px 21px 20px}.card-copy span{display:inline-block;font-size:13px;background:var(--lime);border-radius:10px;padding:3px 8px}.card-copy h3{font-size:clamp(21px,2.3vw,32px);letter-spacing:-.04em;margin:7px 0}.card-copy p{font-size:16px;line-height:1.6;margin:0;color:#414a41}.craft{background:#f3eadf}.subhead{font-size:24px;margin:28px 0 16px}.collection-tabs{display:flex;gap:7px;margin-bottom:22px;flex-wrap:wrap}.collection-tabs button{border:1px solid var(--ink);border-radius:99px;background:transparent;padding:8px 18px;cursor:pointer}.collection-tabs button[aria-selected=true]{background:var(--ink);color:white}[hidden]{display:none!important}.social{background:#f1d8eb}.social-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px}.social-intro{max-width:530px;font-size:19px;line-height:1.7;margin:0}.social-results{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}.social-results div{background:#fff8f8;border:1px solid var(--ink);border-radius:8px;display:flex;flex-direction:column-reverse;padding:18px}.social-results dd{font:800 clamp(28px,4vw,65px)/1.15 system-ui,sans-serif;margin:0 0 8px;letter-spacing:-.05em}.social-results dt{font-size:14px}.social-process{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}.social-process article{border-top:1px solid var(--ink);padding:13px 0}.social-process h3{margin:0 0 7px;font-size:19px}.social-process p{margin:0;line-height:1.6}.end{background:var(--ink);color:var(--paper);padding:27px 0}.end-inner,.end-inner div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}.end-inner span{font-weight:700}.end-inner small{font-weight:400;margin-left:7px}.end-inner a{font-size:14px}
+@media(max-width:1070px){.new-wrap{width:calc(100% - 60px)}.hero-art{min-height:400px}.hero h1{font-size:clamp(48px,7.5vw,86px)}}@media(max-width:800px){.mast{grid-template-columns:1fr auto;gap:9px;min-height:0}.mast nav{grid-column:1/-1;grid-row:2;justify-content:center}.mast nav a{padding:7px 9px;font-size:13px}.mast-profile{grid-row:1;grid-column:2}.hero{grid-template-columns:1fr;gap:30px;padding-block:34px;min-height:0}.hero h1{font-size:clamp(49px,11vw,83px)}.hero-tag{margin-bottom:14px}.hero-description{margin:19px 0 14px}.hero-art{min-height:360px}.television{width:min(80%,360px)}.section-head{align-items:start;flex-direction:column}.resume-grid{grid-template-columns:1fr}.social-grid{grid-template-columns:1fr}.section{padding:42px 0 50px}}@media(max-width:520px){.new-wrap{width:calc(100% - 32px)}.mast{padding-inline:12px}.mast nav{gap:1px}.mast nav a{padding-inline:6px;font-size:12px}.hero-art{min-height:312px;padding-top:47px}.tv-caption{bottom:12px;left:13px;right:13px;font-size:12px}.s1,.s3{left:6%}.cards,.social-process{grid-template-columns:1fr}.section-head h2{font-size:37px}.card-copy{padding:14px 15px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{body.print-resume .mast,body.print-resume .hero,body.print-resume .seam,body.print-resume main>section:not(#resume),body.print-resume #print-resume{display:none!important}body.print-resume #resume{padding:0}}
+
+
+.card[id], [role=tabpanel]{scroll-margin-top:116px}
+
+@view-transition{navigation:none}
+::view-transition-old(root){animation:.22s ease-in both page-out}
+::view-transition-new(root){animation:.46s cubic-bezier(.2,.8,.22,1) both page-in}
+@keyframes page-out{to{opacity:0;transform:translateY(-12px)}}
+@keyframes page-in{from{opacity:0;clip-path:inset(12% 0 0);transform:translateY(18px)}}
+body.motion-site{--paper:#f7f3eb;background:var(--paper)}
+.motion-site .mast{background:#f7f3ebed;border:0;min-height:88px}
+.motion-site .identity strong{font:700 16px "Microsoft YaHei",sans-serif}
+.motion-site .mark{border-radius:4px}
+.motion-site .mast nav{background:none;border:0;gap:5px;padding:0}
+.motion-site .mast nav a{display:block;overflow:hidden;background:#ede8de;border:0;border-radius:3px;padding:10px 16px}
+.motion-site .mast nav a:nth-child(odd){border-radius:99px}
+.motion-site .mast nav a:hover,.motion-site .mast nav a:focus-visible,.motion-site .mast nav a[aria-current]{background:#e2edab}
+.motion-site .mast nav .nav-text{display:block;position:relative;transition:transform .28s cubic-bezier(.2,.78,.24,1)}
+.motion-site .mast nav a .nav-text::after{content:attr(data-label);position:absolute;top:140%;left:0;white-space:nowrap}
+.motion-site .mast nav a{height:42px}
+.motion-site .mast nav a:hover .nav-text,.motion-site .mast nav a:focus-visible .nav-text{transform:translateY(-140%)}
+.motion-site .hotkey{justify-self:end;background:none;border:0;font:600 14px ui-monospace,monospace;cursor:pointer;padding:7px 0}
+.hotkey kbd,.command-panel kbd{font:inherit;border:1px solid currentColor;border-radius:3px;padding:0 .34em}
+.motion-site .hero{display:flex;position:relative;flex-direction:column;justify-content:center;align-items:center;gap:0;min-height:max(631px,calc(100svh - 88px));padding:68px 0 100px;isolation:isolate}
+.motion-site .hero-art{display:grid;order:-1;min-height:0;width:min(540px,91%);border:0;background:none;overflow:visible;padding:21px 18px 32px;z-index:2}
+.motion-site .orbit,.motion-site .spark{display:none}
+.motion-site .television{width:min(71%,365px);transform:perspective(900px) rotateX(var(--pitch,0deg)) rotateY(var(--yaw,0deg)) rotateZ(var(--roll,-7deg));transition:transform .38s cubic-bezier(.2,.65,.3,1)}
+.motion-site .television:hover,.motion-site .television:focus-within{--roll:-3deg}
+.motion-site .tv-cabinet{box-shadow:inset 0 2px 0 #ffe1bb,inset 0 -5px 0 #8a3e3855,8px 10px 0 #6f473b,10px 12px 0 #372619,18px 23px 33px #34255038}
+.motion-site .tv-caption{position:static;display:flex;justify-content:center;margin-top:34px;gap:14px;flex-wrap:wrap;text-align:center;color:#423c34}
+.motion-site .tv-caption span{font-family:ui-monospace,monospace}
+.motion-site .hero-type{display:contents}
+.motion-site .hero-tag,.motion-site .hero-description{position:absolute;bottom:40px;margin:0;line-height:1.5}
+.motion-site .hero-tag{left:0;border:0;padding:0}
+.motion-site .hero-description{right:0;max-width:29ch;text-align:right;font-size:14px}
+.motion-site .hero .action{display:none}
+.motion-site .hero h1{white-space:normal;text-align:center;font-size:clamp(47px,7.7vw,113px);font-weight:880;line-height:1.04;letter-spacing:-.085em;z-index:1;margin:-13px 0 0}
+.motion-site .hero h1 .word-row{display:flex;align-items:center;justify-content:center;gap:.12em;transform:none;background:none;border-radius:0;margin:0;padding:0}
+.motion-site .hero h1 .word-row+.word-row{margin-top:.065em}
+.motion-site .hero h1 .word{display:inline-block;transform:none;padding:.015em .18em .1em .11em;margin:0;background:#ece7dd;border-radius:.07em;font-style:normal}
+.motion-site .hero h1 .word-lav{background:#e7ddff;border-radius:1em}
+.motion-site .hero h1 .word-lime{background:#e3f0a0;border-radius:.09em}
+.motion-site .hero h1 .word-pink{background:#f8cae6;border-radius:1em}
+.motion-site .seam{display:none}
+.motion-site .section{padding-block:clamp(68px,9vw,135px)}
+.motion-site .section-head{margin-bottom:36px;padding-bottom:25px}
+.motion-site .resume{background:#171916;color:#f8f5ec}
+.motion-site .resume .section-head{border-color:#f4f1e46b}
+.motion-site .resume-summary{color:#1b2220;background:#e6dcfa}
+.motion-site .resume-list article{border-color:#faf8ef55}
+.motion-site .resume-list .job-meta{color:#dfdacf}
+.motion-site .resume .button{background:#e3efa1;color:#1b2220}
+.motion-site .cards{align-items:start}
+.motion-site .cards>.card:nth-child(even){margin-top:clamp(14px,4vw,52px)}
+.motion-site .card{box-shadow:none;border-radius:4px;transition:transform .26s,background .26s}
+.motion-site .card:hover{transform:translateY(-5px);background:#eff5ce}
+.motion-site .card-visual{aspect-ratio:1.5}
+html[data-catalog-tone=mono] body{filter:grayscale(1)}
+html[data-catalog-tone=invert] body{filter:invert(1) hue-rotate(180deg)}
+.command-panel{border:1px solid #393d29;background:#171c17;color:#f8f5eb;width:min(640px,calc(100% - 26px));padding:clamp(20px,5vw,38px);border-radius:10px;box-shadow:0 16px 80px #15191888;font-family:ui-monospace,"Microsoft YaHei",monospace;max-height:90svh}
+.command-panel::backdrop{background:#14151070;backdrop-filter:blur(7px)}
+.command-panel[open]{animation:.29s ease-out both page-in}
+.command-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}.command-head h2{margin:0;font-size:23px}
+.command-head button,.command-options button{border:1px solid #c8d7ac77;color:inherit;background:none;border-radius:5px;padding:7px 10px;cursor:pointer}
+.command-options button:hover,.command-options button:focus-visible{background:#dfea9e;color:#171c17}
+.command-panel form label{display:block;font-size:14px;margin-bottom:8px}
+.command-entry{display:flex;gap:8px}.command-entry input{width:100%;border:1px solid #c8d7ac77;background:#272e24;color:inherit;padding:10px 12px;font:inherit;border-radius:5px}
+.command-entry button{background:#e3ef9d;border:0;border-radius:4px;padding:8px 14px;color:#1b2220;cursor:pointer}
+.command-options{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 12px}.command-status{margin:0;min-height:1.5em;font-size:14px;color:#d0dab8}
+.intro-curtain{position:fixed;inset:0;z-index:30;pointer-events:none;display:grid;place-items:center;background:#dfeaab;color:#181b16;animation:.72s cubic-bezier(.6,.01,.42,1) both intro-curtain}
+.intro-curtain span{font:800 clamp(27px,6vw,68px)/1 "Microsoft YaHei",sans-serif}
+@keyframes intro-curtain{0%,29%{clip-path:inset(0 0 0)}100%{clip-path:inset(0 0 100%)}}
+.intro-playing .hero-art{animation: .88s .22s cubic-bezier(.17,.79,.2,1) both tv-in}
+.intro-playing .hero h1 .word{animation:.54s calc(.39s + var(--delay,0ms)) cubic-bezier(.18,.67,.24,1) both word-in}
+@keyframes tv-in{from{opacity:0;transform:translateY(58px) rotate(-12deg) scale(.82)}to{opacity:1;transform:none}}
+@keyframes word-in{from{opacity:0;clip-path:inset(98% 0 0);transform:translateY(27px)}to{opacity:1;clip-path:inset(0);transform:none}}
+.television.is-switching .tv-image-wrap{animation:.30s ease-out both crt-tune}
+@keyframes crt-tune{0%{transform:scaleY(.11);filter:brightness(2.5)}34%{transform:scaleY(1.06);filter:contrast(1.55)}to{transform:none;filter:none}}
+.motion-ready [data-reveal]{transition:opacity .6s ease,transform .65s cubic-bezier(.18,.71,.27,1)}
+.motion-ready [data-reveal]:not(.is-revealed){opacity:0;transform:translateY(36px)}
+.motion-ready [data-reveal]:focus-within{opacity:1;transform:none}
+@media(max-width:800px){.motion-site .mast nav{justify-content:center}.motion-site .mast nav a{height:36px;padding:8px 8px}.motion-site .hotkey{grid-row:1;grid-column:2}.motion-site .hero{padding:50px 0 86px;min-height:0}.motion-site .hero h1{font-size:clamp(41px,11vw,83px)}.motion-site .hero-tag,.motion-site .hero-description{bottom:19px;font-size:12px}.motion-site .hero-description{max-width:19ch}.motion-site .hero-art{width:min(490px,100%);padding-bottom:30px}}
+@media(max-width:520px){.motion-site .mast nav{gap:3px}.motion-site .mast nav a{padding-inline:7px}.motion-site .cards>.card:nth-child(even){margin-top:0}.motion-site .television{width:78%}.motion-site .hero-tag span{display:none}.motion-site .hero .tv-caption{font-size:12px}.motion-site .hero-description{max-width:17ch}.motion-site .hero{padding-top:49px}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}.intro-curtain{display:none}.motion-ready [data-reveal]:not(.is-revealed){opacity:1;transform:none}}
+@media print{.intro-curtain,.command-panel{display:none!important}}
+
+
+.motion-site .mast nav a .nav-text::after{opacity:0}
+.motion-site .mast nav a:hover .nav-text::after,.motion-site .mast nav a:focus-visible .nav-text::after{opacity:1}
+@media(min-width:801px){
+  .motion-site .hero{min-height:max(584px,calc(100svh - 88px));padding:42px 0 72px}
+  .motion-site .hero-art{padding-block:17px 22px}
+  .motion-site .television{width:min(71%,365px,41svh)}
+  .motion-site .tv-caption{margin-top:27px}
+  .motion-site .hero h1{font-size:min(8vw,105px,10.8svh)}
+  .motion-site .hero-tag,.motion-site .hero-description{bottom:25px}
+}
+@media(max-width:800px){
+  .motion-site .hero-tag,.motion-site .hero-description{bottom:14px}
+}
+
+
+.category-page .section{min-height:calc(100svh - 88px);padding-top:clamp(38px,6vw,85px)}
+.category-page .section-head h1{margin:0;font-size:clamp(37px,5.6vw,76px);letter-spacing:-.08em;line-height:1.1}
+.category-page .section-head h1,.category-page .section-head p{overflow-wrap:anywhere}
+@media(max-width:800px){.category-page .section{min-height:calc(100svh - 104px)}}
+@media print{body.print-resume .end,body.print-resume .skip{display:none!important}}
+::view-transition{pointer-events:none}
+
+/* Keep the navigation visually anchored while the next independent page reveals. */
+.motion-site .mast{view-transition-name:portfolio-nav}
+.motion-site #main{view-transition-name:portfolio-body}
+.motion-site.category-page .mast nav a[aria-current=page]{background:#222020;color:#f7f3eb}
+@media(prefers-reduced-motion:no-preference){
+  ::view-transition-old(root),::view-transition-new(root){animation:none}
+  ::view-transition-old(portfolio-nav){animation:none;opacity:0}
+  ::view-transition-new(portfolio-nav){animation:.30s ease-out both section-nav-in}
+  ::view-transition-old(portfolio-body){animation:.32s cubic-bezier(.5,0,.85,.36) both section-leave}
+  ::view-transition-new(portfolio-body){animation:.56s cubic-bezier(.18,.72,.2,1) both section-enter}
+  ::view-transition-group(portfolio-nav){z-index:2}
+  .category-page .section-head h1{animation:.42s cubic-bezier(.2,.75,.2,1) both section-title}
+  .category-page .gallery-headline h1{animation:.42s cubic-bezier(.2,.75,.2,1) both section-title}
+}
+@keyframes section-nav-in{from{opacity:.85}to{opacity:1}}
+@keyframes section-leave{to{opacity:0;transform:translateY(-19px);clip-path:inset(0 0 11vh)}}
+@keyframes section-enter{from{opacity:0;transform:translateY(23px);clip-path:inset(12vh 0 0)}42%{opacity:1}to{transform:none;clip-path:inset(0)}}
+@keyframes section-title{from{opacity:.3;transform:translateY(12px);clip-path:inset(20% 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){
+  ::view-transition-old(portfolio-nav),::view-transition-new(portfolio-nav),::view-transition-old(portfolio-body),::view-transition-new(portfolio-body){animation:none!important}
+}
+
+.portfolio-home .intro-curtain { background: #151318; color: #f8f2fc; }
+.portfolio-home .intro-curtain span {
+  border: 1px solid #c3a9cc99;
+  background: #332937;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 999px;
+}
+
+[hidden]{display:none!important}
+:root{--red:#a74025;--pine:#203e35;--hair:#cfc5b1;--soft:#fffdf7;--serif:Georgia,"Songti SC","SimSun",serif}
+body.motion-site{color:var(--pine);background-color:#f7f3eb}
+body.motion-site:before{content:"";pointer-events:none;position:fixed;inset:0;opacity:.036;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 144 144' xmlns='http://www.w3.org/2000/svg' width='144' height='144'%3E%3Cfilter id='a'%3E%3CfeTurbulence baseFrequency='.79' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23a)' opacity='1' d='M0 0h144v144H0z'/%3E%3C/svg%3E");z-index:12}
+body.motion-site .mast{min-height:74px;color:#252a25}
+main{width:min(1180px,89%);margin:18px auto 0}
+main button,main figure,main p,main dl,main dd,main h1,main h2,main h3,#viewer p{margin:0}
+main button,#viewer button{border:0;background:none;padding:0;cursor:pointer}
+main button:focus-visible,#viewer button:focus-visible{outline:3px solid #b65834;outline-offset:3px}
+.shelf,.serial,.switcher,.folio-line,.images-nav,.eyebrow,.tags,.result,.polaroid figcaption{display:flex;align-items:center}
+.shelf{justify-content:space-between;border-bottom:1px solid var(--hair);gap:12px}
+.serial{font-weight:700;gap:13px;letter-spacing:.07em;font-size:17px}
+.serial i,.folio-line span,.chapterbar i{font:italic 600 19px Georgia;color:var(--red)}
+.serial i{font-size:25px}
+.switcher{gap:24px}
+.switcher button{padding:12px 3px 15px;position:relative;font-size:16px;color:#6e6e63}
+.switcher [aria-selected=true]{color:var(--red);font-weight:700}
+.switcher [aria-selected=true]:after{content:"";position:absolute;height:3px;bottom:-1px;left:0;right:0;background:var(--red);border-radius:3px}
+.cover{display:grid;grid-template-columns:49% 46%;gap:5%;align-items:center;padding:clamp(35px,4.1vw,62px) 0 clamp(37px,4.1vw,60px)}
+.folio-line,.eyebrow{color:var(--red);font-weight:650;gap:12px;font-size:15px;letter-spacing:.045em}
+.folio-line span:after{content:"";display:inline-block;width:36px;height:1px;vertical-align:middle;margin-left:12px;background:currentColor}
+.summary h1{font-size:clamp(35px,4.55vw,64px);line-height:1.23;letter-spacing:-.055em;margin:16px 0 25px;font-weight:850;text-wrap:balance}
+#atomm-creator-ops h1{font-size:clamp(32px,4.18vw,58px)}
+.summary em{position:relative;color:var(--red);font-style:normal;white-space:nowrap}
+.summary svg{position:absolute;bottom:-.1em;left:1%;width:100%;height:.18em;opacity:.67}
+.summary p,.story-text p,.takeaway p,.closing p{line-height:1.94;color:#434e46;font-size:clamp(16px,1.29vw,18px);text-wrap:pretty}
+.summary p{max-width:31em}
+main strong{color:var(--pine);font-weight:700}
+.handle,.callout{margin-top:18px;font-size:15px;color:#645b4e}
+.handle b{margin-left:5px;font:italic bold 20px Georgia;color:var(--red)}
+.callout{border-left:3px solid #ad563a;padding-left:12px;line-height:1.7}
+.callout strong{color:var(--red);font-size:18px;white-space:nowrap}
+.album{position:relative;padding:3% 5% 5% 7%;isolation:isolate}
+.polaroid,.snap{padding:2.6%;background:var(--soft);box-shadow:0 2px 2px #392a1921,0 12px 26px #523c2226;border:1px solid #e5dccb;transform:rotate(3.5deg)}
+.polaroid:before{content:"";position:absolute;top:-3%;left:32%;width:36%;height:8%;background:#e3d2aada;clip-path:polygon(0 4%,100% 0,99% 14%,100% 30%,98% 42%,100% 65%,98% 75%,100% 96%,1% 100%,2% 77%,0 62%,2% 47%,0 26%,2% 18%);transform:rotate(-8deg);z-index:1;pointer-events:none}
+.zoom{display:block;width:100%;overflow:hidden;cursor:zoom-in}
+.zoom img{transition:transform .4s ease}
+.zoom:hover img{transform:scale(1.02)}
+.polaroid img{aspect-ratio:4/3;object-fit:cover}
+.polaroid figcaption{justify-content:flex-end;gap:12px;padding:3.7% 1% 1.2%;font-size:clamp(11px,1.05vw,15px);font-family:var(--serif);font-weight:bold}
+.polaroid figcaption span{color:var(--red)}
+.snap{position:absolute;width:36%;left:-2%;bottom:0;transform:rotate(-9deg);padding:1.6%;z-index:1}
+.snap img{aspect-ratio:1.27;object-fit:cover}
+#atomm-creator-ops .snap img{aspect-ratio:1;object-fit:contain}
+.postmark{position:absolute;top:-3%;right:-2%;width:20%;color:#a33b21;opacity:.86;transform:rotate(16deg);pointer-events:none;filter:drop-shadow(0 0 1.5px #fff2dc)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid #baaf99;background:#f2ecdf80;padding:clamp(19px,2vw,28px) 0}
+.facts div{display:flex;flex-direction:column-reverse;text-align:center;gap:7px}
+.facts div+div{border-left:1px solid var(--hair)}
+.facts dd{font:600 clamp(34px,3.8vw,51px)/1.05 Georgia;letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.facts dd span{font:600 .46em "Microsoft YaHei",sans-serif;margin-left:5px;color:var(--red)}
+.facts dt{font-size:clamp(13px,1.12vw,16px);color:#565c51}
+.chapterbar{display:flex;gap:4px;padding-top:clamp(32px,4.5vw,64px);flex-wrap:wrap}
+.chapterbar button{flex:1;background:#ede7dc;color:#535a52;border-radius:10px 10px 0 0;padding:15px 5px;font-weight:600;font-size:clamp(13px,1.15vw,16px);transition:background .2s}
+.chapterbar i{font-size:1em;margin-right:.63em}
+.chapterbar button:hover{background:#e6dcc9}
+.chapterbar [aria-selected=true],.chapterbar [aria-selected=true]:hover{background:var(--pine);color:#fffaf1}
+.chapterbar [aria-selected=true] i{color:#f4c997}
+.spread{display:grid;align-items:center;grid-template-columns:46% 1fr;gap:5%;background:#fffcf5;padding:clamp(24px,3.6vw,50px);border:1px solid #d6cbb8;border-top:3px solid var(--pine);border-radius:0 0 12px 12px}
+.story-text h2,.closing h2{font-size:clamp(24px,2.5vw,34px);line-height:1.4;letter-spacing:-.035em;margin:10px 0 14px;text-wrap:balance}
+.tags{gap:8px;flex-wrap:wrap;margin:0 0 20px}
+.tags span{font-size:13px;background:#ecebe6;padding:5px 11px;border-radius:5px;color:#4b544f}
+.story-text p+p,.closing p+p{margin-top:12px}
+.result{margin-top:22px;flex-wrap:wrap;border-top:1px dashed #ccbca5;gap:8px 18px;color:var(--red);padding-top:18px;font-size:16px}
+.gallery{min-width:0;position:relative}
+.gallery figure img{aspect-ratio:4/3;object-fit:contain;background:#efe9de}
+.gallery.web figure img{aspect-ratio:auto;max-height:415px;background:white;object-fit:contain}
+.gallery figcaption{padding:14px 0 0;color:#70685b;font-size:13px;line-height:1.6;min-height:34px}
+.gallery:has(.images-nav) figcaption{padding-right:116px}
+.images-nav{position:absolute;right:0;bottom:-3px;gap:9px}
+.images-nav button{width:29px;height:29px;border-radius:50%;border:1px solid #cfc7b9}
+.images-nav button:hover,.turn:hover{color:var(--red);border-color:var(--red)}
+.images-nav span{font:14px Georgia}
+.growth{display:grid;grid-template-columns:repeat(3,1fr);margin:20px 0 10px;border-block:1px solid var(--hair);padding:15px 0;gap:8px}
+.growth div{font-size:13px}
+.growth b{display:block;font-size:clamp(18px,1.8vw,25px);margin-bottom:6px}
+.growth i{font-style:normal;color:var(--red);white-space:nowrap}
+.source{color:#6b6459;font-size:12px}
+.takeaway{display:grid;grid-template-columns:23% 1fr;align-items:start;margin:35px auto 0;padding:0 4%}
+.takeaway h3{font-size:18px;color:var(--red);line-height:1.9}
+.turn{display:block;margin:35px auto 0;border-bottom:1px solid;padding:6px;font-weight:700}
+.closing{margin:55px auto 0;padding:46px 7% 58px;position:relative;border-top:1px solid var(--hair);text-align:center}
+.closing span{position:absolute;top:-19px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 20px;color:var(--red);font-size:30px}
+.closing h2{color:var(--red);margin:0 0 20px}
+.closing p{max-width:780px;margin-inline:auto;text-align:left}
+#viewer{padding:12px;border:0;max-width:94vw;max-height:94dvh;background:#fcf9f2;color:var(--pine)}
+#viewer::backdrop{background:#151c19d9}
+#viewer img{max-height:80dvh;width:auto;max-width:100%;margin:auto;object-fit:contain}
+#viewer p{text-align:center;padding:10px 0 0;font-size:14px}
+#viewer button{position:absolute;top:18px;right:18px;background:#fffffff2;width:36px;height:36px;border-radius:50%;font-size:26px}
+@media(max-width:980px){main{width:92%}.summary h1{font-size:4.8vw}.summary p,.story-text p,.takeaway p,.closing p{font-size:15px}.chapterbar button{flex:1 0 30%;border-radius:5px}.chapterbar{margin-bottom:7px}.takeaway{grid-template-columns:1fr;gap:7px}}
+@media(max-width:760px){main{width:90%;margin-top:8px}.motion-site.category-page .mast{position:relative;padding-inline:4%;gap:12px}.motion-site.category-page .mast nav{justify-content:space-between;gap:1px}.motion-site.category-page .mast nav a{font-size:clamp(11px,3.25vw,14px);padding-inline:1.6vw;height:35px}.serial{display:none}.switcher{width:100%;gap:8px}.switcher button{flex:1;font-size:15px}.cover,.spread{grid-template-columns:1fr;gap:24px}.cover{padding:30px 0}.summary h1,#atomm-creator-ops h1{font-size:clamp(31px,9.45vw,51px);margin:13px 0 20px}.summary p,.story-text p{line-height:1.83}.album{width:min(94%,470px);margin:4px auto}.facts{grid-template-columns:1fr 1fr;row-gap:23px}.facts div:nth-child(3){border:0}.facts dd{font-size:33px}.chapterbar button{font-size:13px;flex-basis:46%;padding:12px 0}.spread{padding:22px 17px;gap:22px}.story-text{order:-1}.takeaway{padding:0;margin-top:22px}.takeaway h3{font-size:17px}.tags{margin-bottom:12px}.result{font-size:14px;margin-top:15px}.gallery figcaption{font-size:12px}.gallery:has(.images-nav) figcaption{min-height:40px}.closing{padding:34px 0}.closing h2{font-size:clamp(20px,5.8vw,26px)}.growth b{font-size:17px}.growth div{font-size:12px}.growth i{display:block}.turn{margin-top:26px}.postmark{width:22%}}
+@media(prefers-reduced-motion:no-preference){.volume:not([hidden]),.spread:not([hidden]){animation:reveal-ops .32s ease-out}@keyframes reveal-ops{from{opacity:.5;transform:translateY(5px)}}}</style></head><body class="motion-site category-page" id="top"><a class="skip" href="#main">跳到正文</a><header class="mast">
     <a class="identity" href="index.html" aria-label="熊诗昳作品集首页"><span class="mark" aria-hidden="true">✳</span><strong>熊诗昳</strong></a>
     <nav aria-label="主导航"><a href="experience.html" aria-label="工作经历"><span class="nav-text" aria-hidden="true" data-label="工作经历">工作经历</span></a><a href="environment.html" aria-label="环境设计作品"><span class="nav-text" aria-hidden="true" data-label="环境设计作品">环境设计作品</span></a><a href="handmade.html" aria-label="手工作品"><span class="nav-text" aria-hidden="true" data-label="手工作品">手工作品</span></a><a href="social.html" aria-current="page" aria-label="内容运营"><span class="nav-text" aria-hidden="true" data-label="内容运营">内容运营</span></a></nav>
     <button class="hotkey" type="button" aria-haspopup="dialog">快捷导航 <kbd>/</kbd></button>
-  </header><main id="main" class="account-page">
-  <div class="ops-header">
-    <p class="channel"><span>04</span> 内容运营</p>
-    <div class="ops-picker" aria-label="运营项目">
-      <button type="button" aria-controls="personal-ops" aria-selected="true">个人账号运营</button>
-      <button type="button" aria-controls="atomm-creator-ops" aria-selected="false">Atomm 内容运营</button>
-    </div>
-  </div>
-  <div id="personal-ops">
-  <section class="story" id="social" aria-labelledby="account-title">
-    <div class="lead">
-      <h1 id="account-title">从兴趣创作，<br>到一门<em>小生意<svg viewBox="0 0 180 13" aria-hidden="true"><path d="M2 10Q77 -3 178 6Q107 5 58 12"/></svg></em></h1>
-      <p class="intro">2023 年，我开始在小红书分享自己做的演唱会周边，想认识更多喜欢周深的人。后来，评论区里多了一个问题——“哪里买啊？”</p>
-      <p class="profile-name">小红书 <strong>@+-</strong></p>
-    </div>
-    <div class="prints">
-      <a class="print main-print" href="projects/paper-lamp.html">
-        <img src="assets/craft-spot-light.webp" alt="暖光下的圣诞树、铃铛和星形纸雕灯" fetchpriority="high">
-        <span>纸雕灯系列 <i aria-hidden="true">↗</i></span>
-      </a>
-      <a class="print small-print" href="projects/paper-lamp.html" aria-label="查看纸雕灯的设计过程" tabindex="-1">
-        <img src="assets/craft-pieces/lamp-sketching.webp" alt="我在平板上绘制纸雕灯草图">
-      </a>
-    </div>
-  </section>
-  <dl class="results" aria-label="运营成果">
-    <div><dt><span>单条视频</span><span>最高播放量</span></dt><dd>28万<span>+</span></dd></div>
-    <div><dt><span>微信群</span><span>累计销售额</span></dt><dd>超10万元</dd></div>
-    <div><dt><span>粉丝群与</span><span>购买群合计</span></dt><dd>近千人</dd></div>
-  </dl>
-  <section class="album" aria-label="手作账号运营记录" id="account-profile">
-    <div class="chapters" aria-label="运营记录章节">
-      <a href="#creator">账号 <span>Creator</span></a>
-      <a href="#content">内容 <span>Content</span></a>
-      <a href="#product">产品 <span>Product</span></a>
-      <a href="#community">社群 <span>Community</span></a>
-    </div>
-    <article id="creator" class="sheet">
-      <a class="photo" href="projects/paper-bookmarks.html">
-        <img src="assets/craft-pieces/bookmarks-book-open-window.webp" alt="窗前展开的纸雕书册与演唱会人物剪影">
-        <span>纸雕书签与衍生手幅 ↗</span>
-      </a>
-      <div class="notes">
-        <h2>我自己也是用户</h2>
-        <p>演唱会结束后，我想把最喜欢的舞台带回家。和同担交换物料时，我也会想，什么样的纪念品能让人一直留在身边？</p>
-        <p>我把舞台做成能逐页撕开的便签，把演出中的人物剪影做成书签，又把同一组图案用在现场能举起来的反光手幅上。这些想法从草图变成实物的过程，就是我在小红书分享的内容。</p>
-        <dl class="figures"><div><dt>小红书粉丝</dt><dd>2,830</dd></div><div><dt>账号累计获赞与收藏</dt><dd>3.3 万</dd></div></dl>
-      </div>
-    </article>
-    <article id="content" class="sheet">
-      <a class="photo" href="projects/paper-stage.html">
-        <img src="assets/craft-pieces/stage-first-lit-night-cover.webp" alt="929Hz 纸雕舞台便签亮灯后的成品">
-        <span>929Hz 纸雕舞台便签 ↗</span>
-      </a>
-      <div class="notes">
-        <h2>一叠便签，怎么变成一座舞台？</h2>
-        <p>做 929Hz 纸雕舞台便签的视频时，我把“撕开”这个动作放在故事的中心。每撕下一层，舞台就多露出一点。等到灯光亮起，才看清整座舞台。</p>
-        <p>这条视频用了同担熟悉的一句话做标题——《9.29Hz 音乐响起的时候我们同频共振》。它成了账号里播放量最高的一条视频。</p>
-        <dl class="figures"><div><dt>单条视频播放量</dt><dd>28 万+</dd></div><div><dt>单条视频点赞与收藏合计</dt><dd>2 万+</dd></div></dl>
-      </div>
-    </article>
-    <article id="product" class="sheet">
-      <a class="photo" href="projects/paper-stage.html#process">
-        <img src="assets/craft-pieces/stage-first-open-ivory.webp" alt="透明盒盖下的舞台、屏幕和延伸台面">
-        <span>查看舞台的分层与打样 ↗</span>
-      </a>
-      <div class="notes">
-        <h2>从一张图纸到批量生产</h2>
-        <p>为了让便签一层层撕开后能拼成舞台，我先建模还原顶棚、屏幕和台面，再按纸张叠放的顺序拆出每层轮廓，把可以撕下来的部分设计成人物书签。</p>
-        <p>设计和打样由我独立完成。样品调整好以后，我自己联系工厂批量生产，再通过微信群销售。上线前三个月，盈利超过了 1 万元。</p>
-        <dl class="figures"><div><dt>首 3 个月盈利</dt><dd>超 1 万元</dd></div><div><dt>累计销售额</dt><dd>超 10 万元</dd></div></dl>
-      </div>
-    </article>
-    <article id="community" class="sheet">
-      <a class="photo" href="projects/blue-box-paper-stage.html">
-        <img src="assets/craft-pieces/blue-box-stage-editorial-cover-refined.webp" alt="《深深的》纸雕舞台便签撕开前后的对比">
-        <span>《深深的》纸雕舞台便签 ↗</span>
-      </a>
-      <div class="notes">
-        <h2>把同担的意见带回设计里</h2>
-        <p>在《深深的》纸雕舞台便签的评论区，有人问“哪里买啊”，也有人在开售后追问“老师还有吗”。我会在评论里回复开售和截止时间，在微信购买群里跟进购买需求。</p>
-        <p>粉丝群则更像我的工作台。画设计稿时，我会拿出方案听听大家的想法。等样品做出来，我再请大家一起看，根据反馈修改后再交给工厂。</p>
-        <dl class="figures"><div><dt>粉丝群与购买群合计</dt><dd>近千人</dd></div><div><dt>复购率</dt><dd>35%</dd></div></dl>
-      </div>
-    </article>
-  </section>
-  <section class="afterword" aria-labelledby="lesson">
-    <h2 id="lesson">这段经历教会我的事</h2>
-    <p>一条评论可以是下一件作品的起点。做手作账号时，我从同担的提问里找选题，也从打样反馈里找设计要改的地方。后来在 xTool 做案例设计和社区运营时，我也会先问自己，用户看到这件作品，最想亲手试哪一步？我就从这一步开始讲。</p>
-  </section>
-  </div>
-<div id="atomm-creator-ops" hidden>
-  <div class="ao-intro">
-    <div>
-      <h1>在 Atomm，我有<br><em>两个身份</em></h1>
-      <p>我是 xTool 旗下创意社区 Atomm 的运营实习生，也是这里的创作者。我在社区发布的手作案例，累计被下载了 2,000 多次。</p>
-      <p>我做过纸雕、贺卡和包装，自己画图、打样，也把作品发到小红书，听大家的反馈。后来做内容运营，这段经历给了我一个很具体的判断标准。换成我，看到这个案例，会愿意花一个周末把它做出来吗？</p>
-    </div>
-    <div class="ao-cover">
-      <figure class="ao-print"><img src="assets/project-113851-1.webp" alt="我的婚礼新人剪影立体贺卡"><figcaption>我的作品　/　婚礼新人剪影贺卡</figcaption></figure>
-      <div class="ao-stamp" aria-hidden="true">Atomm<br><small>MAKER</small></div>
-    </div>
-  </div>
-  <div class="ao-stats">
-    <div><b>69<small> 个</small></b>搭建与维护的 Hub</div>
-    <div><b>2,000<small> 份</small></b>采购与上线素材</div>
-    <div><b>17<small> 位</small></b>参与采访的创作者</div>
-    <div><b>3<small> 场</small></b>独立策划的竞赛</div>
-  </div>
-  <nav aria-label="Atomm 工作项目">
-    <button type="button" data-key="hubs">Hub 搭建</button>
-    <button type="button" data-key="campaign">竞赛策划</button>
-    <button type="button" data-key="resources">素材库</button>
-    <button type="button" data-key="people">创作者采访</button>
-    <button type="button" data-key="guides">新手教程</button>
-    <button type="button" data-key="analysis">数据与工具</button>
-  </nav>
-  <div class="ao-paper" aria-live="polite">
-    <section id="atomm-hubs" data-key="hubs">
-      <div class="ao-pics">
-        <figure><img loading="lazy" src="assets/atomm-ops/hub.jpg" alt="Atomm Hub 机型分类、筛选项和六个机型专题"><figcaption>机型专题 · 案例筛选与编排</figcaption></figure>
-        <figure><img loading="lazy" src="assets/atomm-ops/season.jpg" alt="节日专题中的圣诞节、感恩节和新年 Hub"><figcaption>节日专题 · 内容分类与搭建</figcaption></figure>
-        <div class="ao-tagline">Hub 早期周浏览量 7,000–9,000，点击率 9.59%</div>
-      </div>
-      <div class="ao-copy">
-        <div class="ao-label">01 / What I Built</div>
-        <h2>从案例合集到 69 个 Hub</h2>
-        <p>我从搭建案例合集和机型落地页做起，后来从零搭建了 Atomm 的 Hub 聚合页，负责 69 个专题的案例筛选、编排和维护。</p>
-        <h3>How I Think</h3>
-        <p>我自己找灵感有两种情况。一种是手上有台机器，想看看它还能做什么。另一种是已经想好了要送人一张贺卡，就差一份能跟着做的图纸。</p>
-        <p>所以做机型页，我会挑差异大的作品，展示同一台机器的不同用法。做圣诞专题，我会把贺卡、树挂饰、礼盒分开，每一类都配上案例和教程。</p>
-      </div>
-    </section>
-    <section id="atomm-campaign" data-key="campaign" hidden>
-      <div class="ao-pics ao-posters">
-        <figure><img loading="lazy" src="assets/atomm-ops/mix.jpg" alt="Mix It, Make It 创意组合大赛主视觉"><figcaption>创意组合大赛　/　独立策划</figcaption></figure>
-        <figure><img loading="lazy" src="assets/atomm-ops/thank.jpg" alt="感恩节创意大赛主视觉"><figcaption>感恩节创意大赛　/　独立策划</figcaption></figure>
-        <figure><img loading="lazy" src="assets/atomm-ops/wedding.jpg" alt="婚礼主题竞赛主视觉"><figcaption>婚礼主题竞赛　/　独立策划</figcaption></figure>
-      </div>
-      <div class="ao-copy">
-        <div class="ao-label">02 / What I Actually Did</div>
-        <h2>独立策划 3 场竞赛</h2>
-        <ul class="ao-contests">
-          <li>我独立负责感恩节、创意组合和婚礼主题竞赛，从选题、规则、奖项到活动页搭建和宣传文案。</li>
-          <li>创意组合大赛里，我设了多工艺和多材料两个组别，分别搭配参赛示例。</li>
-        </ul>
-        <h3>My Advantage</h3>
-        <p>我用 C1 做红酒盒时，一件包装就用到了压痕、彩印、烫金和切割。换个思路，单用切割，把木板和毛毡搭在一起也能做出作品。我希望两种创作思路都有机会参赛。</p>
-      </div>
-    </section>
-    <section id="atomm-resources" data-key="resources" hidden>
-      <div class="ao-pics">
-        <figure><img loading="lazy" src="assets/atomm-ops/design.jpg" alt="Designs 婚礼主题搜索结果和设计类型、加工工艺、文件格式筛选栏"><figcaption>Designs　/　婚礼主题素材筛选示例</figcaption></figure>
-      </div>
-      <div class="ao-copy">
-        <div class="ao-label">03 / What I Actually Did</div>
-        <h2>2,000 份素材的选品与上线</h2>
-        <p>我参与了 Atomm 与卓特视觉的采购洽谈和选品，负责素材整理、上传、分发，也参与搭建了素材库的分类体系。</p>
-        <h3>My Advantage</h3>
-        <p>做纸雕让我养成了一个习惯。看到一张漂亮的剪影，我会先在脑子里把它切一遍。比如我做的婚礼贺卡，人物的手、裙摆和底座，哪里必须连着，哪里可以镂空，都要提前想好。</p>
-        <p>所以选素材时，我会把图案和具体工艺放在一起看。适合印刷的图，拿去做镂空纸雕，可能还要重新处理连接处。</p>
-      </div>
-    </section>
-    <section id="atomm-people" data-key="people" hidden>
-      <div class="ao-pics">
-        <figure><img loading="lazy" src="assets/atomm-ops/blog.jpg" alt="Atomm 博客用户故事栏目页面示例"><figcaption>Atomm Blog　/　用户故事栏目示例</figcaption></figure>
-        <div class="ao-tagline">我也负责付费内容审核、处理举报和回复官号评论。</div>
-      </div>
-      <div class="ao-copy">
-        <div class="ao-label">04 / Creator Interviews</div>
-        <h2>和 17 位创作者聊作品</h2>
-        <p>我从社区里筛选头部创作者，联系并安排访谈，参与了 17 位创作者的采访。我也负责把访谈整理成专访，发布到 Atomm Blog。</p>
-        <h3>My Perspective</h3>
-        <p>我自己做周边，会把样品发到粉丝群里，听完意见再改。最后发在小红书上的照片，往往看不出中间改过多少次。</p>
-        <p>所以采访时，我会特别留意初稿和成品之间的差别。哪一步做不出来，换了什么材料，为什么最后保留了这个版本，这些细节才是我想写进专访的。</p>
-      </div>
-    </section>
-    <section id="atomm-guides" data-key="guides" hidden>
-      <div class="ao-pics">
-        <figure><img loading="lazy" src="assets/atomm-ops/guide.jpg" alt="xTool M2 初学者指南首屏"><figcaption>M2 Hub　/　新手指南入口</figcaption></figure>
-        <div class="ao-tagline">教程模板设计　/　文案撰写　/　组件需求与配置</div>
-      </div>
-      <div class="ao-copy">
-        <div class="ao-label">05 / What I Built</div>
-        <h2>给 20 多款机型写新手教程</h2>
-        <p>我搭建了七步新手教程模板，负责内容撰写、页面排版和配置，也把不同机型共用的页面需求整理给产品团队。</p>
-        <h3>What I Learned</h3>
-        <p>自己会做一件东西，和能带着第一次用机器的人做出来，差别还挺大。最难的是判断哪些信息现在就要讲，哪些可以晚一点。</p>
-        <p>比如 M2 教程，我把动手做第一件作品放在第三步。等手上有了成品，再讲材料和参数，读者就有东西可以对照了。</p>
-      </div>
-    </section>
-    <section id="atomm-analysis" data-key="analysis" hidden>
-      <div class="ao-pics">
-        <figure><img loading="lazy" src="assets/atomm-ops/christmas.jpg" alt="圣诞 Hub 以挂饰、卡片礼盒、圣诞小屋为创作入口"><figcaption>圣诞 Hub　/　按成品类型组织创作入口</figcaption></figure>
-        <div class="ao-data"><h3>Hub 运营数据</h3><div>浏览量 17.31 万 <b>+76.6%</b></div><div>独立访客 5.16 万 <b>+56.1%</b></div><div>出站按钮点击量 <b>+64.4%</b></div><small>2026 年 11 月与 10 月对比</small></div>
-      </div>
-      <div class="ao-copy">
-        <div class="ao-label">06 / Data &amp; AI Workflow</div>
-        <h2>我怎么判断一个页面好不好用</h2>
-        <p>做个人账号，我能直接在群里问大家的意见。做 Atomm，我会先看同事整理的访问和点击数据，再用 Microsoft Clarity 看用户实际怎么逛这个页面。</p>
-        <p>我在 M2、O1 和圣诞专题里试过不同的模块顺序和内容组合，比较哪些入口更容易被看到、被点击。</p>
-        <h3>What I Built</h3>
-        <p>维护 69 个专题时，很多配置要反复做。我用 Codex 辅助搭页面，也把常用的搭建步骤写成 Skill。下次做同类专题，就可以把时间花在挑案例和排内容上。</p>
-      </div>
-    </section>
-  </div>
-  <div class="ao-closing"><b>What I Bring</b><p>拿到一台新机器，我能自己画图、打样、做出一件作品。做完之后，我还知道哪一步值得拍下来写成教程，哪几种做法放在一起，能变成下一场比赛的题目。</p></div>
+  </header>
+<main id="main"><div class="shelf"><div class="serial"><i>04</i> 内容运营</div><div class="switcher" role="tablist" aria-label="运营项目"><button role="tab" aria-controls="personal-ops" aria-selected="true" id="personal-ops-tab">个人账号运营</button><button role="tab" id="atomm-creator-ops-tab" aria-controls="atomm-creator-ops" aria-selected="false" tabindex="-1">Atomm 内容运营</button></div></div>
+<div class="volume" id="personal-ops" >
+<section class="cover">
+<div class="summary"><div class="folio-line"><span>01</span> 个人账号运营</div>
+<h1>从兴趣创作，<br><em>到跑通商业闭环<svg aria-hidden="true" viewBox="0 0 360 15" preserveAspectRatio="none"><path fill="currentColor" d="M3 12Q110 -5 342 4Q363 7 351 9Q165 4 5 15Z"/></svg></em></h1>
+<p>2023 年，出于对音乐和手工的热爱，我在小红书开始分享原创演唱会周边。从最初的同好交流，到独立跑通<strong>产品设计、内容种草、社群维护与供应链落地</strong>，完成了一次从 0 到 1 的独立品牌经营。</p><div class="handle">小红书 <b>@+-</b></div></div>
+<div class="album"><figure class="polaroid"><button class="zoom " aria-label="放大查看929Hz 舞台纸雕便签"><img alt="929Hz 舞台纸雕便签" src="assets/craft-pieces/stage-first-lit-night-cover.webp" fetchpriority="high" decoding="async"></button><figcaption>929Hz 舞台纸雕便签<span>✳</span></figcaption></figure><figure class="snap"><button class="zoom " aria-label="放大查看舞台便签结构"><img alt="舞台便签结构" src="assets/craft-pieces/stage-first-open-ivory.webp" loading="lazy" decoding="async"></button></figure><svg class="postmark" viewBox="0 0 114 114" aria-hidden="true"><defs><path id="ring0" d="M 57,57 m -39,0 a 39,39 0 1,1 78,0 a 39,39 0 1,1 -78,0"/></defs><g stroke="currentColor" fill="none"><circle cx="57" cy="57" r="52" stroke-width="2"/><circle cx="57" cy="57" r="48" stroke-dasharray="2 2"/><circle cx="57" cy="57" r="33"/></g><text font-size="10.7" font-weight="bold" letter-spacing="1.15" fill="currentColor"><textPath href="#ring0" textLength="243">PAPER ART • 2023 • PAPER ART • 2023 • </textPath></text><g transform="translate(57,57) rotate(-17)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M-23 -9 23 -19 5 20 -4 5 -18 0Z M-18 0 23 -19 -4 5 -8 14 -9 4 M-8 14 0 10"/></g></svg></div>
+</section>
+<dl class="facts"><div><dt>账号粉丝</dt><dd>2,830<span></span></dd></div><div><dt>累计获赞收藏</dt><dd>3.3<span>万+</span></dd></div><div><dt>单条最高播放</dt><dd>28<span>万+</span></dd></div><div><dt>累计销售额</dt><dd>10<span>万+</span></dd></div></dl>
+<div class="chapterbar" role="tablist" aria-label="个人账号运营章节"><button id="creator-tab" role="tab" aria-controls="creator" aria-selected="true" tabindex="0"><i>01</i>账号定位</button><button id="content-tab" role="tab" aria-controls="content" aria-selected="false" tabindex="-1"><i>02</i>内容创作</button><button id="product-tab" role="tab" aria-controls="product" aria-selected="false" tabindex="-1"><i>03</i>产品与转化</button><button id="community-tab" role="tab" aria-controls="community" aria-selected="false" tabindex="-1"><i>04</i>社群运营</button></div>
+<section class="spread" role="tabpanel" aria-labelledby="creator-tab" id="creator" >
+<div class="gallery "><figure ><button class="zoom " aria-label="放大查看纸雕书签 · 演唱会人物剪影"><img alt="纸雕书签 · 演唱会人物剪影" src="assets/craft-pieces/bookmarks-book-open-window.webp" loading="lazy" decoding="async"></button><figcaption>纸雕书签 · 演唱会人物剪影</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看演唱会反光手幅"><img alt="演唱会反光手幅" src="assets/craft-pieces/bookmarks-banner-night-front.webp" loading="lazy" decoding="async"></button><figcaption>演唱会反光手幅</figcaption></figure>
+<div class="images-nav"><button data-step="-1" aria-label="上一张图片">←</button><span aria-live="polite">1 / 2</span><button data-step="1" aria-label="下一张图片">→</button></div></div>
+<div class="story-text"><div class="eyebrow">01 / 账号定位</div><h2>精准切入兴趣圈层的情感需求</h2><div class="tags"><span>圈层洞察</span><span>从 0 到 1</span></div><p>既是粉丝，也是设计者，让我对演唱会里的舞台、光影和情绪记忆有天然的敏感度。我将舞台场景、人物剪影等元素转化为纸雕便签、书签、反光手幅等原创周边，持续在小红书记录设计与制作过程，精准沉淀高黏性同好。</p></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="content-tab" id="content" hidden>
+<div class="gallery "><figure ><button class="zoom " aria-label="放大查看929Hz 舞台纸雕便签 · 亮灯效果"><img alt="929Hz 舞台纸雕便签 · 亮灯效果" src="assets/craft-pieces/stage-first-lit-night-cover.webp" loading="lazy" decoding="async"></button><figcaption>929Hz 舞台纸雕便签 · 亮灯效果</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看纸层结构"><img alt="纸层结构" src="assets/craft-pieces/stage-first-stack.webp" loading="lazy" decoding="async"></button><figcaption>纸层结构</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看舞台结构"><img alt="舞台结构" src="assets/craft-pieces/stage-first-open-ivory.webp" loading="lazy" decoding="async"></button><figcaption>舞台结构</figcaption></figure>
+<div class="images-nav"><button data-step="-1" aria-label="上一张图片">←</button><span aria-live="polite">1 / 3</span><button data-step="1" aria-label="下一张图片">→</button></div></div>
+<div class="story-text"><div class="eyebrow">02 / 内容创作</div><h2>让产品结构本身成为好内容</h2><div class="tags"><span>视频策划</span><span>内容种草</span></div><p>以爆款「929Hz 舞台纸雕便签」为例，我围绕“逐层撕开便签 → 舞台逐渐显现 → 灯光亮起”的解压过程设计视频节奏，用直观的视觉奇观叠加粉丝熟悉的舞台记忆，引爆情绪共鸣。</p><div class="result"><b>单条播放 28 万+</b><b>获赞收藏 2 万+</b></div></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="product-tab" id="product" hidden>
+<div class="gallery "><figure ><button class="zoom " aria-label="放大查看舞台便签 · 实物打样"><img alt="舞台便签 · 实物打样" src="assets/craft-pieces/stage-first-open-ivory.webp" loading="lazy" decoding="async"></button><figcaption>舞台便签 · 实物打样</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看舞台分层建模"><img alt="舞台分层建模" src="assets/craft-pieces/stage-layer-model.webp" loading="lazy" decoding="async"></button><figcaption>舞台分层建模</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看切割制作"><img alt="切割制作" src="assets/craft-pieces/stage-cutting.webp" loading="lazy" decoding="async"></button><figcaption>切割制作</figcaption></figure>
+<div class="images-nav"><button data-step="-1" aria-label="上一张图片">←</button><span aria-live="polite">1 / 3</span><button data-step="1" aria-label="下一张图片">→</button></div></div>
+<div class="story-text"><div class="eyebrow">03 / 产品与转化</div><h2>懂设计，也能把产品做出来卖出去</h2><div class="tags"><span>独立打样</span><span>私域转化</span></div><p>独立完成从创意构思、结构建模、图纸绘制到打样的全流程，并直接对接工厂推进量产。通过小红书内容种草与私域微信社群承接，打通原创设计到商业变现的完整链路。</p><div class="result"><b>前三个月盈利超 1 万元</b><b>累计销售额超 10 万元</b></div></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="community-tab" id="community" hidden>
+<div class="gallery "><figure ><button class="zoom " aria-label="放大查看《深深的》纸雕舞台便签"><img alt="《深深的》纸雕舞台便签" src="assets/craft-pieces/blue-box-stage-editorial-cover-refined.webp" loading="lazy" decoding="async"></button><figcaption>《深深的》纸雕舞台便签</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看纸雕便签 · 结构细节"><img alt="纸雕便签 · 结构细节" src="assets/craft-pieces/blue-box-supp-modules.webp" loading="lazy" decoding="async"></button><figcaption>纸雕便签 · 结构细节</figcaption></figure>
+<div class="images-nav"><button data-step="-1" aria-label="上一张图片">←</button><span aria-live="polite">1 / 2</span><button data-step="1" aria-label="下一张图片">→</button></div></div>
+<div class="story-text"><div class="eyebrow">04 / 社群运营</div><h2>让用户参与产品的诞生</h2><div class="tags"><span>社群维护</span><span>产品迭代</span></div><p>搭建粉丝交流群与购买群，在设计、打样阶段提前放出方案收集反馈，让核心用户真正参与产品迭代。高频互动不仅带来了极高的复购，也成为后续新品开发的灵感池。</p><div class="result"><b>社群规模近千人</b><b>复购率 35%</b></div></div>
+</section>
+<aside class="takeaway"><h3>这段经历带给我的：</h3><p>亲手操盘过从内容到交易的全链路，让我学会同时用<strong>创作者、消费者和经营者</strong>的视角思考问题——这也是我后来做创意社区运营最宝贵的底层体感。</p></aside>
+<button class="turn" data-volume="1">02　Atomm 内容运营 →</button>
+</div><div class="volume" id="atomm-creator-ops" hidden>
+<section class="cover">
+<div class="summary"><div class="folio-line"><span>02</span> Atomm 内容运营</div>
+<h1>带着创作者视角，<br><em>搭建创意社区生态<svg aria-hidden="true" viewBox="0 0 360 15" preserveAspectRatio="none"><path fill="currentColor" d="M3 12Q110 -5 342 4Q363 7 351 9Q165 4 5 15Z"/></svg></em></h1>
+<p>在 xTool 旗下创意社区 Atomm，我既是内容运营者，也是活跃创作者。从亲手打磨纸雕、包装案例，到负责平台内容体系、活动策划与创作者生态，一线的制作经验让我能更精准地筛选好内容、读懂创作者的真实痛点。</p><div class="callout">个人发布的创作案例在 Atomm 累计下载 <strong>2,000+ 次</strong>。</div></div>
+<div class="album"><figure class="polaroid"><button class="zoom " aria-label="放大查看婚礼新人剪影贺卡"><img alt="婚礼新人剪影贺卡" src="assets/project-113851-1.webp" loading="lazy" decoding="async"></button><figcaption>婚礼新人剪影贺卡<span>✳</span></figcaption></figure><figure class="snap"><button class="zoom " aria-label="放大查看仙人掌多层纸雕"><img alt="仙人掌多层纸雕" src="assets/cactus-layered-paper-cover.webp" loading="lazy" decoding="async"></button></figure><svg class="postmark" viewBox="0 0 114 114" aria-hidden="true"><defs><path id="ring1" d="M 57,57 m -39,0 a 39,39 0 1,1 78,0 a 39,39 0 1,1 -78,0"/></defs><g stroke="currentColor" fill="none"><circle cx="57" cy="57" r="52" stroke-width="2"/><circle cx="57" cy="57" r="48" stroke-dasharray="2 2"/><circle cx="57" cy="57" r="33"/></g><text font-size="10.7" font-weight="bold" letter-spacing="1.15" fill="currentColor"><textPath href="#ring1" textLength="243">ATOMM • MAKER • ATOMM • MAKER • </textPath></text><g transform="translate(57,57) rotate(-17)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M-23 -9 23 -19 5 20 -4 5 -18 0Z M-18 0 23 -19 -4 5 -8 14 -9 4 M-8 14 0 10"/></g></svg></div>
+</section>
+<dl class="facts"><div><dt>Hub 专题搭建维护</dt><dd>69<span>个</span></dd></div><div><dt>素材采购与上线</dt><dd>2,000<span>份</span></dd></div><div><dt>头部创作者访谈</dt><dd>17<span>位</span></dd></div><div><dt>独立策划竞赛</dt><dd>3<span>场</span></dd></div></dl>
+<div class="chapterbar" role="tablist" aria-label="Atomm 内容运营章节"><button id="atomm-hubs-tab" role="tab" aria-controls="atomm-hubs" aria-selected="true" tabindex="0"><i>01</i>专题内容运营</button><button id="atomm-campaign-tab" role="tab" aria-controls="atomm-campaign" aria-selected="false" tabindex="-1"><i>02</i>社区活动策划</button><button id="atomm-resources-tab" role="tab" aria-controls="atomm-resources" aria-selected="false" tabindex="-1"><i>03</i>素材内容运营</button><button id="atomm-people-tab" role="tab" aria-controls="atomm-people" aria-selected="false" tabindex="-1"><i>04</i>创作者运营</button><button id="atomm-guides-tab" role="tab" aria-controls="atomm-guides" aria-selected="false" tabindex="-1"><i>05</i>新用户内容建设</button><button id="atomm-analysis-tab" role="tab" aria-controls="atomm-analysis" aria-selected="false" tabindex="-1"><i>06</i>数据驱动与 AI 提效</button></div>
+<section class="spread" role="tabpanel" aria-labelledby="atomm-hubs-tab" id="atomm-hubs" >
+<div class="gallery web"><figure ><button class="zoom " aria-label="放大查看Atomm Hub · 机型专题"><img alt="Atomm Hub · 机型专题" src="assets/atomm-ops/hub.jpg" loading="lazy" decoding="async"></button><figcaption>Atomm Hub · 机型专题</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看Atomm Hub · 节日专题"><img alt="Atomm Hub · 节日专题" src="assets/atomm-ops/season.jpg" loading="lazy" decoding="async"></button><figcaption>Atomm Hub · 节日专题</figcaption></figure>
+<div class="images-nav"><button data-step="-1" aria-label="上一张图片">←</button><span aria-live="polite">1 / 2</span><button data-step="1" aria-label="下一张图片">→</button></div></div>
+<div class="story-text"><div class="eyebrow">01 / 专题内容运营</div><h2>从零搭建专题内容体系</h2><div class="tags"><span>Hub 搭建</span><span>内容编排</span></div><p>从案例合集与机型落地页起步，主导从零搭建 Atomm Hub 聚合页，累计负责 <strong>69 个专题</strong>的内容筛选、分类编排与维护。结合不同机型的加工能力、材料特性和真实创作场景制定差异化内容组合，帮用户更快找到可落地的灵感。</p><div class="result"><b>Hub 早期周浏览量 7,000–9,000</b><b>点击率 9.59%</b></div></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="atomm-campaign-tab" id="atomm-campaign" hidden>
+<div class="gallery web"><figure ><button class="zoom " aria-label="放大查看创意组合大赛"><img alt="创意组合大赛" src="assets/atomm-ops/mix.jpg" loading="lazy" decoding="async"></button><figcaption>创意组合大赛</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看感恩节竞赛"><img alt="感恩节竞赛" src="assets/atomm-ops/thank.jpg" loading="lazy" decoding="async"></button><figcaption>感恩节竞赛</figcaption></figure><figure hidden><button class="zoom " aria-label="放大查看婚礼主题竞赛"><img alt="婚礼主题竞赛" src="assets/atomm-ops/wedding.jpg" loading="lazy" decoding="async"></button><figcaption>婚礼主题竞赛</figcaption></figure>
+<div class="images-nav"><button data-step="-1" aria-label="上一张图片">←</button><span aria-live="polite">1 / 3</span><button data-step="1" aria-label="下一张图片">→</button></div></div>
+<div class="story-text"><div class="eyebrow">02 / 社区活动策划</div><h2>用真实创作痛点驱动活动参与</h2><div class="tags"><span>独立策划</span><span>赛制设计</span></div><p>独立策划感恩节、婚礼主题及创意组合 3 场社区竞赛，负责选题、赛制、奖项、页面搭建及宣发全流程。其中「创意组合大赛」结合多工艺、多材料的实际制作经验设置双组别，既照顾了新手门槛，也激发了资深玩家的创作欲。</p><div class="result"><b>感恩节竞赛征集 146 件作品</b><b>婚礼主题征集 94 件作品</b></div></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="atomm-resources-tab" id="atomm-resources" hidden>
+<div class="gallery web"><figure ><button class="zoom " aria-label="放大查看Designs · 婚礼主题素材与分类筛选"><img alt="Designs · 婚礼主题素材与分类筛选" src="assets/atomm-ops/design.jpg" loading="lazy" decoding="async"></button><figcaption>Designs · 婚礼主题素材与分类筛选</figcaption></figure>
 </div>
-</main><section id="contact" class="end"><div class="new-wrap end-inner"><span>熊诗昳 <small>个人作品集</small></span><div><a href="#top">返回顶部</a></div></div></section><dialog id="command-panel" class="command-panel" aria-labelledby="command-title"><div class="command-head"><h2 id="command-title">快捷导航</h2><button class="close-command" type="button">关闭 <kbd>Esc</kbd></button></div><form><label for="quick-command">输入命令或选择快捷项</label><div class="command-entry"><input id="quick-command" type="text" autocomplete="off" spellcheck="false" placeholder="例如 craft"><button type="submit">执行</button></div></form><div class="command-options"><button type="button" data-command="home">首页</button><button type="button" data-command="career">工作经历</button><button type="button" data-command="space">环境设计作品</button><button type="button" data-command="craft">手工作品</button><button type="button" data-command="social">内容运营</button><button type="button" data-command="bw">灰度</button><button type="button" data-command="negative">反色</button><button type="button" data-command="reset">恢复原色</button></div><p class="command-status" role="status"></p></dialog></body></html>
+<div class="story-text"><div class="eyebrow">03 / 素材内容运营</div><h2>以一线制作经验做内容选品</h2><div class="tags"><span>素材采购</span><span>工艺适配</span></div><p>参与 Atomm 与卓特视觉的素材采购洽谈与内容筛选，完成 <strong>2,000 份素材</strong>的整合、上传与分发，并搭建素材库分类体系。凭借纸雕、切割、印刷等实操经验，从图案结构、工艺适配度和应用场景把关，确保上架素材“好看更能做”。</p></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="atomm-people-tab" id="atomm-people" hidden>
+<div class="gallery web"><figure ><button class="zoom " aria-label="放大查看Atomm Blog · 创作者故事"><img alt="Atomm Blog · 创作者故事" src="assets/atomm-ops/blog.jpg" loading="lazy" decoding="async"></button><figcaption>Atomm Blog · 创作者故事</figcaption></figure>
+</div>
+<div class="story-text"><div class="eyebrow">04 / 创作者运营</div><h2>挖出成品之外的创作经验</h2><div class="tags"><span>创作者访谈</span><span>社区维护</span></div><p>参与 <strong>17 位头部创作者</strong>的深度访谈，涵盖筛选建联、访谈执行与 Blog 撰写发布。因为自己也做设计、跑工艺，对话能真正深入到灵感来源、设计取舍、材料踩坑与制作难点。同时兼顾付费内容审核、举报处理及官方账号互动，维护社区健康氛围。</p></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="atomm-guides-tab" id="atomm-guides" hidden>
+<div class="gallery web"><figure ><button class="zoom " aria-label="放大查看M2 Hub · 新手指南入口"><img alt="M2 Hub · 新手指南入口" src="assets/atomm-ops/guide.jpg" loading="lazy" decoding="async"></button><figcaption>M2 Hub · 新手指南入口</figcaption></figure>
+</div>
+<div class="story-text"><div class="eyebrow">05 / 新用户内容建设</div><h2>重构新手教程的学习曲线</h2><div class="tags"><span>七步式教程</span><span>用户引导</span></div><p>负责 <strong>20+ 款机型</strong>的新手教程建设，设计「七步式」标准化模板并协同产品团队梳理通用组件需求。结合实操体感重新排序学习路径——以 M2 为例，将“首次做出成品”前置到第三步，让新手在成就感中自然理解材料与参数。</p></div>
+</section><section class="spread" role="tabpanel" aria-labelledby="atomm-analysis-tab" id="atomm-analysis" hidden>
+<div class="gallery web"><figure ><button class="zoom " aria-label="放大查看圣诞 Hub · 内容入口与模块编排"><img alt="圣诞 Hub · 内容入口与模块编排" src="assets/atomm-ops/christmas.jpg" loading="lazy" decoding="async"></button><figcaption>圣诞 Hub · 内容入口与模块编排</figcaption></figure>
+<div class="growth"><div><b>17.31 万</b>浏览量 <i>↑76.6%</i></div><div><b>5.16 万</b>独立访客 <i>↑56.1%</i></div><div><b>+64.4%</b>出站按钮点击量</div></div><small class="source">数据来源：Atomm Hub 运营数据，2026 年 11 月 vs 10 月。</small></div>
+<div class="story-text"><div class="eyebrow">06 / 数据驱动与 AI 提效</div><h2>用数据优化体验，用 AI 释放精力</h2><div class="tags"><span>数据驱动</span><span>AI 提效</span></div><p><strong>数据分析：</strong>结合团队运营数据与 Microsoft Clarity 行为追踪，复盘页面路径、停留关注度与入口点击；围绕 M2、O1 及圣诞专题持续测试模块排序与内容组合。</p><p><strong>AI 工作流：</strong>使用 Codex 辅助页面搭建与内容配置，将高频重复流程沉淀为可复用的 Skill，把省下来的时间重新投入到更有价值的内容策划与选品中。</p></div>
+</section>
+
+<button class="turn" data-volume="0">← 01　个人账号运营</button>
+</div>
+<section class="closing"><span aria-hidden="true">✳</span><h2>创作是起点，运营是延伸。</h2>
+<p>设计经历让我知道一件好作品是怎么诞生的；个人账号运营让我直面真实的用户与商业反馈；而 Atomm 社区运营，让我学会了站在更大的生态视角去放大内容的价值。</p>
+<p>未来，我希望能继续带着<strong>设计能力、创作体感与运营思维</strong>，让好创意被更多人看见，也让更多人享受动手的乐趣。</p></section>
+</main><dialog id="viewer" aria-label="图片预览"><button aria-label="关闭大图">×</button><img alt=""><p></p></dialog>
+<section id="contact" class="end"><div class="new-wrap end-inner"><span>熊诗昳 <small>个人作品集</small></span><div><a href="#top">返回顶部</a></div></div></section><dialog id="command-panel" class="command-panel" aria-labelledby="command-title"><div class="command-head"><h2 id="command-title">快捷导航</h2><button class="close-command" type="button">关闭 <kbd>Esc</kbd></button></div><form><label for="quick-command">输入命令或选择快捷项</label><div class="command-entry"><input id="quick-command" type="text" autocomplete="off" spellcheck="false" placeholder="例如 craft"><button type="submit">执行</button></div></form><div class="command-options"><button type="button" data-command="home">首页</button><button type="button" data-command="career">工作经历</button><button type="button" data-command="space">环境设计作品</button><button type="button" data-command="craft">手工作品</button><button type="button" data-command="social">内容运营</button><button type="button" data-command="bw">灰度</button><button type="button" data-command="negative">反色</button><button type="button" data-command="reset">恢复原色</button></div><p class="command-status" role="status"></p></dialog><script>{
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+const page = document.body;
+const d = document.querySelector('#command-panel');
+const input = d.querySelector('input');
+const out = d.querySelector('.command-status');
+const opener = document.querySelector('.hotkey');
+const routes = {
+  home:'index.html', career:'experience.html', space:'environment.html', craft:'handmade.html', social:'social.html',
+  首页:'index.html', 工作经历:'experience.html', 环境设计作品:'environment.html', 手工作品:'handmade.html', 内容运营:'social.html'
+};
+const tones = {bw:'mono',negative:'invert',reset:'',灰度:'mono',反色:'invert',重置:''};
+function command(value) {
+  const key = value.trim().toLowerCase();
+  if(Object.hasOwn(routes,key)){
+    d.close();
+    window.location.assign(destination(routes[key]));
+    return;
+  }
+  if(Object.hasOwn(tones,key)){
+    document.documentElement.dataset.catalogTone=tones[key];
+    out.textContent=key==='reset'||key==='重置'?'已恢复原色。':'已切换画面效果。';
+    input.value='';
+    return;
+  }
+  if(key==='close'||key==='关闭'){d.close();return;}
+  out.textContent=key?'没有这个命令，可以选下面的快捷项。':'请选择一个快捷项。';
+}
+function showCommands(){
+  if(d.open)return;
+  out.textContent='';
+  input.value='';
+  d.showModal();
+  input.focus();
+}
+opener.addEventListener('click',showCommands);
+d.addEventListener('close',()=>opener.focus({preventScroll:true}));
+d.querySelector('form').addEventListener('submit',event=>{event.preventDefault();command(input.value);});
+d.querySelector('.close-command').addEventListener('click',()=>d.close());
+for(const button of d.querySelectorAll('[data-command]')){
+  button.addEventListener('click',()=>command(button.dataset.command));
+}
+window.addEventListener('keydown',event=>{
+  if(event.key!=='/'||event.metaKey||event.ctrlKey||event.altKey||event.target.matches('input,textarea,[contenteditable]'))return;
+  event.preventDefault();
+  showCommands();
+});
+function shouldPlayIntro(){
+  try {
+    if(sessionStorage.getItem('studio-intro-playing'))return false;
+    sessionStorage.setItem('studio-intro-playing','1');
+    return true;
+  } catch { return false; }
+}
+if(page.classList.contains('portfolio-home') && matchMedia('(hover: hover) and (pointer: fine)').matches && !reduce.matches && !location.hash && shouldPlayIntro()){
+
+  const curtain=document.createElement('div');
+  curtain.className='intro-curtain';
+  curtain.setAttribute('aria-hidden','true');
+  curtain.innerHTML='<span>熊诗昳 · 作品集</span>';
+  page.prepend(curtain);
+  page.classList.add('intro-playing');
+  window.setTimeout(()=>curtain.remove(),760);
+  window.setTimeout(()=>page.classList.remove('intro-playing'),1400);
+}
+if(!reduce.matches && 'IntersectionObserver' in window){
+  const reveals=document.querySelectorAll('.section-head,.card,.resume-summary,.resume-list article,.social-results,.social-process article');
+  const observer=new IntersectionObserver(entries=>{
+    for(const entry of entries){
+      if(!entry.isIntersecting)continue;
+      entry.target.classList.add('is-revealed');
+      observer.unobserve(entry.target);
+    }
+  },{rootMargin:'0px 0px -7% 0px',threshold:.08});
+  for(const element of reveals){
+    element.setAttribute('data-reveal','');
+    if(element.getBoundingClientRect().top<innerHeight*.9 && element.getClientRects().length)element.classList.add('is-revealed');
+    else observer.observe(element);
+  }
+  page.classList.add('motion-ready');
+}
+const tv=document.querySelector('.television');
+const art=document.querySelector('.hero-art');
+if(tv && art && !reduce.matches && matchMedia('(pointer:fine)').matches){
+  art.addEventListener('pointermove',event=>{
+    const bounds=art.getBoundingClientRect();
+    tv.style.setProperty('--yaw',(((event.clientX-bounds.left)/bounds.width-.5)*21).toFixed(1)+'deg');
+    tv.style.setProperty('--pitch',(((event.clientY-bounds.top)/bounds.height-.5)*-17).toFixed(1)+'deg');
+  });
+  art.addEventListener('pointerleave',()=>{
+    tv.style.removeProperty('--yaw');
+    tv.style.removeProperty('--pitch');
+  });
+}
+if(tv){
+  const snow = tv.querySelector('.tv-snow');
+  const ctx = snow.getContext('2d', {alpha:false});
+  const {width, height} = snow;
+  const frame = ctx?.createImageData(width, height);
+  const duration = 460;
+  let animation;
+
+  function stopSnow(){
+    cancelAnimationFrame(animation);
+    snow.hidden = true;
+  }
+
+  function playSnow(){
+    stopSnow();
+    tv.classList.remove('is-switching');
+    if(!ctx || reduce.matches || tv.dataset.power !== 'on') return;
+    const start = performance.now();
+    const offset = Math.random() * height;
+    function draw(now){
+      const t = Math.max(0, (now - start) / duration);
+      if(t >= 1) return stopSnow();
+      // A rolling sync band and a few unstable scan lines over fine analogue grain.
+      const band = (offset + t * height * 1.35) % height;
+      let i = 0;
+      for(let y = 0; y < height; y++){
+        const distance = Math.abs(y - band);
+        const roll = Math.max(0, 1 - Math.min(distance, height - distance) / 21);
+        const streak = Math.random() < .035 ? Math.random() * 95 - 45 : 0;
+        const bias = (y % 2 ? -10 : 5) + streak - 66 * roll + (Math.random() - .5) * 28;
+        for(let x = 0; x < width; x++){
+          const value = 14 + Math.random() * 225 + bias;
+          frame.data[i++] = value;
+          frame.data[i++] = value;
+          frame.data[i++] = value;
+          frame.data[i++] = 255;
+        }
+      }
+      ctx.putImageData(frame, 0, 0);
+      snow.style.opacity = Math.min(1, (1 - t) / .46);
+      animation = requestAnimationFrame(draw);
+    }
+    snow.hidden = false;
+    draw(start);
+  }
+
+  // The caption button forwards its click to this same dial.
+  tv.querySelector('.tune').addEventListener('click', playSnow);
+  tv.querySelector('.power').addEventListener('click',()=>{
+    stopSnow();
+    if(!reduce.matches) tv.classList.add('is-switching');
+  });
+  tv.querySelector('.tv-image-wrap').addEventListener('animationend',()=>tv.classList.remove('is-switching'));
+  reduce.addEventListener('change', stopSnow);
+  window.addEventListener('pagehide', stopSnow);
+}
+
+}
+</script><script>function destination(route){
+ if(route==='social.html') return location.pathname;
+ return route;
+}
+document.querySelectorAll('.mast a').forEach(a=>a.setAttribute('href',destination(a.getAttribute('href'))));
+const list=(q,e=document)=>Array.from(e.querySelectorAll(q)),getEl=id=>document.getElementById(id);
+const pick=document.querySelector('.switcher'),vols=list('.volume');
+vols.forEach(v=>{v.setAttribute('role','tabpanel');v.setAttribute('aria-labelledby',v.id+'-tab')});
+function select(bar,index){
+ list('button',bar).forEach((b,i)=>{b.setAttribute('aria-selected',i===index);b.tabIndex=i===index?0:-1;getEl(b.getAttribute('aria-controls')).hidden=i!==index});
+}
+function saveTab(){
+ const current=vols.find(v=>!v.hidden).querySelector('.spread:not([hidden])').id;
+ try{history.replaceState(null,'','#'+current)}catch{}
+}
+list('[role=tablist]').forEach(bar=>{
+ const kids=list('button',bar);
+ kids.forEach((b,i)=>{
+ b.addEventListener('click',()=>{select(bar,i);saveTab()});
+ b.addEventListener('keydown',e=>{
+ let n=kids.length,idx={Home:0,End:n-1,ArrowLeft:(i+n-1)%n,ArrowRight:(i+1)%n}[e.key];
+ if(idx===undefined)return;e.preventDefault();kids[idx].focus();kids[idx].click();
+ });
+ });
+});
+function restore(){
+ const hash=location.hash.slice(1),panel=getEl(hash);
+ if(hash==='top'||hash==='main')return;
+ const index=hash==='atomm'||hash.startsWith('atomm-')?1:0;
+ select(pick,index);
+ if(panel?.classList.contains('spread'))select(vols[index].querySelector('.chapterbar'),list('.spread',vols[index]).indexOf(panel));
+}
+restore();window.addEventListener('hashchange',restore);
+list('.turn').forEach(b=>b.addEventListener('click',()=>{let t=pick.children[Number(b.dataset.volume)];t.click();t.focus({preventScroll:true});window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}));
+list('.gallery').forEach(g=>{
+ const figures=list('figure',g);let k=0;
+ list('[data-step]',g).forEach(b=>b.addEventListener('click',()=>{
+ k=(k+Number(b.dataset.step)+figures.length)%figures.length;
+ figures.forEach((f,j)=>f.hidden=j!==k);g.querySelector('.images-nav span').textContent=(k+1)+' / '+figures.length;
+ }));
+});
+const view=getEl('viewer'),enlarged=view.querySelector('img');
+list('.zoom').forEach(b=>b.addEventListener('click',()=>{const im=b.querySelector('img');enlarged.src=im.src;enlarged.alt=im.alt;view.querySelector('p').textContent=im.alt;view.showModal()}));
+view.addEventListener('click',e=>{if(e.target===view||e.target.matches('button'))view.close()});
+view.addEventListener('close',()=>enlarged.removeAttribute('src'));</script></body></html>
